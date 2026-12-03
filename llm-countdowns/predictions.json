@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-23",
+  "lastUpdated": "2026-12-04",
   "researchBaselines": {
     "openai": {
       "name": "GPT-6.2 Astra (Max)",
@@ -54,10 +54,8 @@
       "releaseDate": "2026-09-21"
     },
     "minimax": {
-      "name": "MiniMax M3.1 Flash",
-      "intel": 28.9,
-      "releaseDate": "2026-10-19",
-      "speed": 110.6
+      "name": "MiniMax M4",
+      "releaseDate": "2026-12-04"
     },
     "zai": {
       "name": "GLM-5.4",
@@ -80,7 +78,7 @@
     "mistral": 52,
     "kimi": 99,
     "xiaomi": 40,
-    "minimax": 45,
+    "minimax": 46,
     "zai": 97,
     "tencent": 120
   },
@@ -885,19 +883,22 @@
       ],
       "models": {
         "frontier": {
-          "id": "minimax-pro",
-          "slug": "minimax-pro",
-          "shortName": "MiniMax 3.1 Pro",
-          "predictedName": "MiniMax 3.1 Pro",
+          "id": "minimax-m5",
+          "slug": "minimax-m5",
+          "previousSlugs": [
+            "minimax-pro"
+          ],
+          "shortName": "MiniMax M5",
+          "predictedName": "MiniMax M5 (speculative successor)",
           "category": "frontier",
           "icon": "🪐",
           "stageColor": "#00b4d8",
-          "status": "Teased Pro model; official name, version and release date unconfirmed. MiniMax mentions it at the end of the M3.1 Flash launch post",
+          "status": "Speculative next M-series flagship after M4; no successor announced",
           "hypeScore": 85,
           "expectedGain": 10.2,
-          "explicitTargetDate": "2026-12-03T17:00:00.000Z",
-          "explicitWindowLabel": "Dec 3 is a speculative placeholder; no announced release date",
-          "cadenceDays": 45,
+          "explicitTargetDate": "2027-01-19T09:00:00.000Z",
+          "explicitWindowLabel": "Mid Jan 2027 (single-interval estimate: the 46-day M3.1 Flash to M4 gap applied to Dec 4; low confidence)",
+          "cadenceDays": 46,
           "baseline": {
             "name": "MiniMax M3.1 Flash",
             "intel": 28.9,
@@ -905,13 +906,14 @@
             "speed": 110.6
           },
           "features": [
-            "M3.1 Flash is already available through the MiniMax API, M Plan and MiniMax Code as of Oct 19; it is no longer an upcoming release",
-            "MiniMax's launch post explicitly says Pro will arrive later, but does not confirm an M3 Pro or M3.1 Pro name, specifications or release date",
-            "The countdown is an illustrative 45-day interval after M3.1 Flash, not an announced schedule. The +10.2 gain repeats the observed v5 leap from MiniMax M3 (18.9) to M3.1 Flash (29.1) — the only scored family pair, applied cross-tier to the teased Pro; independent estimate, not a Pro benchmark (AA Data API v5.0.1 catalog, Nov 12).",
-            "Artificial Analysis reports M3.1 Flash at 28.9 on the v5 Intelligence Index (43 on the older revision the Oct 20 check read); this is a rounded observed baseline, not a Pro benchmark"
+            "MiniMax M4 was released Dec 4, 2026 through the MiniMax API, M Plan and MiniMax Code; 2.74T total parameters (66B active), 1M-token context, natively multimodal; API pricing $0.80/$3.10 per million tokens",
+            "M4 is unscored in the Dec 4 AA Data API free catalog (v5, 774 rows), so the measured anchor stays M3.1 Flash — the released flagship advances the date, not the score",
+            "The +10.2 gain repeats the only scored family pair on v5, MiniMax M3 (18.9) to M3.1 Flash (29.1); independent estimate, not an M4 benchmark (AA Data API v5.0.1 catalog, Nov 12)",
+            "MiniMax teases a separate Cyber edition for security research and open weights within weeks, but no M4 Pro/Flash variant or M-series successor is announced",
+            "The countdown is a single-interval illustration (the 46-day M3.1 Flash to M4 gap applied to Dec 4), not an announced schedule"
           ],
-          "source": "https://www.minimax.io/blog/minimax-m31f (Oct 19, 2026; checked Oct 20); Artificial Analysis data feed re-read Nov 1, 2026; baseline: https://artificialanalysis.ai/models/minimax-m3-1-flash; Nov 12 gain review: AA Data API free catalog (v5.0.1)",
-          "lastVerified": "2026-11-12"
+          "source": "https://www.minimax.io/blog/m4 (published Dec 4, 2026; checked Dec 4); AA Data API free catalog re-read Dec 4, 2026 (v5, no M4 row); baseline: https://artificialanalysis.ai/models/minimax-m3-1-flash; Nov 12 gain review: AA Data API free catalog (v5.0.1); prior Pro placeholder retired (https://www.minimax.io/blog/minimax-m31f, Oct 19, 2026)",
+          "lastVerified": "2026-12-04"
         }
       }
     },
