@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-12",
   "researchBaselines": {
     "openai": {
-      "name": "GPT-6.2 Astra (Max)",
-      "intel": 62.1,
-      "releaseDate": "2026-11-17"
+      "name": "GPT-6.3 Astra (Max)",
+      "intel": 64,
+      "releaseDate": "2026-12-11"
     },
     "google": {
       "name": "Gemini 4 Carbon (High)",
@@ -84,7 +84,7 @@
   },
   "defaultIntel": {
     "anthropic": 58.4,
-    "openai": 62.1,
+    "openai": 64,
     "meta": 49.7,
     "xai": 35.0,
     "google": 59.4,
@@ -496,56 +496,57 @@
           "category": "frontier",
           "icon": "🟢",
           "stageColor": "#10a37f",
-          "status": "Speculative successor; no GPT-7 release or date found in the official model catalog/changelog as of Nov 18",
+          "status": "Speculative successor; GPT-6.3 Astra released Dec 11, 2026 and no GPT-7 release or date is established by the checked first-party sources",
           "hypeScore": 99,
-          "expectedGain": 5.2,
+          "expectedGain": 2.0,
           "explicitTargetDate": "2027-01-20T17:00:00.000Z",
           "explicitWindowLabel": "Jan 2027 (tentative; low confidence)",
           "features": [
-            "The official catalog's flagship family is now led by GPT-6.2 Astra and GPT-6.2 Sol (both released Nov 17, 2026), with GPT-6.1 Terra (Oct 26) and GPT-6 Luna also current; gated specialists (gpt-6-rosalind Oct 30, GPT-6-Cyber Nov 5, the latter for approved Daybreak Red users) do not change the flagship lineup",
-            "GPT-7 is a speculative label; no GPT-7 model release or schedule was found in the sources reviewed Nov 18",
+            "The official catalog's flagship family is now led by GPT-6.3 Astra (released Dec 11, 2026 per the OpenAI API changelog), with GPT-6.2 Astra and GPT-6.2 Sol (Nov 17), GPT-6.1 Terra (Oct 26) and GPT-6 Luna also current; gated specialists (gpt-6-rosalind Oct 30, GPT-6-Cyber Nov 5, the latter for approved Daybreak Red users) do not change the flagship lineup",
+            "GPT-7 is a speculative label; no GPT-7 model release or schedule was found in the sources reviewed Dec 12",
             "The Jan 20 date is retained as a low-confidence forecast, not a confirmed release plan",
-            "The Nov 18 AA API catalog scores GPT-6.2 Astra (Max) at 62.1 over GPT-6 Astra (Max) at 56.9 on v5 — an observed same-index flagship step of +5.2 whose interval skipped 6.1. The +5.2 gain repeats that clean v5 delta over the new GPT-6.2 Astra anchor, projecting about 67.3; independent estimate, not a benchmark. This supersedes the retired v4.3 scenario (GPT-6 Astra vs GPT-5.6 Sol +6), which spanned a generation on an index version that is no longer comparable."
+            "The Dec 12 AA free catalog (intelligence index v5) scores GPT-6.3 Astra (Max) at 64 over GPT-6.2 Astra (Max) at 62 on the same index and effort row - a +2 observed flagship step. The +2.0 gain applies that observed delta over the new 64 anchor, projecting about 66; independent estimate, not a benchmark. The previous +5.2 repeated the 56.9 -> 62.1 step from GPT-6 to GPT-6.2 Astra; the 6.3 point release added far less, matching the Sol-line pattern where point releases step less than generation jumps."
           ],
-          "source": "https://developers.openai.com/api/docs/changelog; https://developers.openai.com/api/docs/models (checked Oct 20, 2026); Nov 12 re-check: official catalog/changelog (GPT-6-Cyber system card published Nov 5, gated; no GPT-7) and release coverage; Nov 18 re-check: official changelog lists gpt-6.2-astra and gpt-6.2-sol (Nov 17, 2026 Feature entry; no GPT-7); gain re-derived from the same-index v5 Astra step in the AA Data API free catalog fetched Nov 18, 2026 (gpt-6-2-astra Max 62.1, gpt-6-astra Max 56.9); historical baselines and cadence estimates retained; Nov 12 gain review: AA Data API free catalog (v5.0.1)",
+          "source": "https://developers.openai.com/api/docs/changelog (Dec 11, 2026 Feature entries for gpt-6.3-astra in Responses and Chat Completions; checked Dec 12); https://developers.openai.com/api/docs/models/gpt-6.3-astra (GPT-6.3 Astra, reasoning efforts low/medium/high/xhigh/max); Dec 12 gain re-derived from the AA Data API free catalog (index v5, 4 pages read serially): gpt-6-3-astra Max 64, gpt-6-2-astra Max 62; historical baselines and cadence estimates retained; Nov 12 gain review: AA Data API free catalog (v5.0.1)",
           "baseline": {
-            "name": "GPT-6.2 Astra",
-            "intel": 62.1,
-            "releaseDate": "2026-11-17"
+            "name": "GPT-6.3 Astra",
+            "intel": 64,
+            "releaseDate": "2026-12-11"
           },
-          "lastVerified": "2026-11-18"
+          "lastVerified": "2026-12-12"
         },
         "astra": {
-          "id": "openai-gpt-6-3-astra",
-          "slug": "gpt-6-3-astra",
-          "shortName": "GPT-6.3 Astra",
-          "predictedName": "GPT-6.3 Astra (speculative successor)",
-          "previewDetail": "The GPT-6.3 Astra label is a speculative placeholder; the next Astra version could carry a different number or name.",
+          "id": "openai-gpt-6-4-astra",
+          "slug": "gpt-6-4-astra",
+          "shortName": "GPT-6.4 Astra",
+          "predictedName": "GPT-6.4 Astra (speculative successor)",
+          "previewDetail": "The GPT-6.4 Astra label is a speculative placeholder; the next Astra version could carry a different number or name.",
           "category": "frontier",
           "icon": "🟢",
           "stageColor": "#10a37f",
-          "status": "GPT-6.2 Astra released Nov 17; no next-Astra name, version or release date is established by the checked first-party sources as of Nov 18",
+          "status": "GPT-6.3 Astra released Dec 11, 2026; no next-Astra name, version or release date is established by the checked first-party sources as of Dec 12",
           "hypeScore": 96,
-          "expectedGain": 5.2,
-          "explicitTargetDate": "2027-01-31T09:00:00.000Z",
-          "explicitWindowLabel": "Late Jan 2027 (single-interval estimate; low confidence)",
+          "expectedGain": 2.0,
+          "explicitTargetDate": "2027-02-24T09:00:00.000Z",
+          "explicitWindowLabel": "Late Feb 2027 (single-interval estimate; low confidence)",
           "cadenceDays": 75,
           "previousSlugs": [
-            "gpt-6-1-astra"
+            "gpt-6-1-astra",
+            "gpt-6-3-astra"
           ],
           "features": [
-            "OpenAI shipped GPT-6.2 Astra (gpt-6.2-astra) on Nov 17, 2026 for demanding reasoning and coding tasks; the same changelog entry introduced GPT-6.2 Sol, and both serve through the Responses API and Chat Completions with tool calling requiring the Responses API",
-            "The Astra line skipped 6.1: after Sept 28 reports that GPT-6.1 Astra would not ship because it 'did not fully meet its standards', the next Astra arrived directly as 6.2; the retired 6.1 label now redirects here",
-            "Repeating the 75-day interval from GPT-6 Astra (Sept 3) to GPT-6.2 Astra (Nov 17) gives Jan 31, 2027; one interval is a weak forecasting basis, not an announced schedule. The 09:00 UTC / 17:00 SGT target aligns the displayed date, not a verified launch hour.",
-            "The Nov 18 AA API catalog scores GPT-6.2 Astra (Max) at 62.1 on the v5 index (High 60.1, Xhigh 61.6); no output speed is recorded yet (null, so none is ingested). The +5.2 gain repeats the observed same-index v5 step from GPT-6 Astra (Max, 56.9) to GPT-6.2 Astra (Max, 62.1) — an interval that skipped 6.1, so a single point step could land lower; independent estimate, not a measured result."
+            "OpenAI shipped GPT-6.3 Astra (gpt-6.3-astra) on Dec 11, 2026 per the developer changelog, for complex coding, visual design and research; it adds direct audio input, the video understanding tool and persistent reasoning in the Responses API, and supports reasoning efforts low through max",
+            "The Astra line skipped 6.1: after Sept 28 reports that GPT-6.1 Astra would not ship, the next Astra arrived as 6.2 (Nov 17), then 6.3 (Dec 11); both retired labels redirect here",
+            "The 75-day cadence is the retained single-interval assumption (GPT-6 Astra Sept 3 -> GPT-6.2 Astra Nov 17) applied to the newest release, Dec 11 + 75 = Feb 24, 2027; one interval is a weak forecasting basis, not an announced schedule, and the 09:00 UTC / 17:00 SGT target aligns the displayed date, not a verified launch hour.",
+            "The Dec 12 AA free catalog (index v5) scores GPT-6.3 Astra (Max) at 64 (High 61, Xhigh 62, Medium 57, Low 43, Persistent 63) and GPT-6.2 Astra (Max) at 62 - an observed +2 same-index, same-effort step. The +2.0 gain applies it over the 64 anchor, projecting about 66; independent estimate, not a measured result. Output speed is null, so none is ingested."
           ],
-          "source": "OpenAI changelog: https://developers.openai.com/api/docs/changelog (Nov 17, 2026 Feature entry: gpt-6.2-astra for demanding reasoning and coding; gpt-6.2-sol for everyday coding and agent workflows; Responses API + Chat Completions, tool calling Responses-only); Artificial Analysis Data API free catalog fetched Nov 18, 2026 (index v5): gpt-6-2-astra release_date 2026-11-17, Max 62.1 (High 60.1, Xhigh 61.6), speed null; gpt-6-astra Max 56.9. The GPT-6.3 Astra name and Jan 31 target are speculative extrapolations, not OpenAI announcements.; Nov 12 gain review: AA Data API free catalog (v5.0.1)",
+          "source": "OpenAI changelog: https://developers.openai.com/api/docs/changelog (Dec 11, 2026 Feature entries: gpt-6.3-astra for complex coding, visual design and research; video_read tool; persistent reasoning beta); model page: https://developers.openai.com/api/docs/models/gpt-6.3-astra (efforts low/medium/high/xhigh/max); Artificial Analysis Data API free catalog fetched Dec 12, 2026 (index v5, 4 pages serially): gpt-6-3-astra release_date 2026-12-11, Max 64 (High 61, Xhigh 62, Medium 57, Low 43, Persistent 63), speed null; gpt-6-2-astra Max 62. The GPT-6.4 Astra name and Feb 24 target are speculative extrapolations, not OpenAI announcements.; Nov 12 gain review: AA Data API free catalog (v5.0.1)",
           "baseline": {
-            "name": "GPT-6.2 Astra",
-            "intel": 62.1,
-            "releaseDate": "2026-11-17"
+            "name": "GPT-6.3 Astra",
+            "intel": 64,
+            "releaseDate": "2026-12-11"
           },
-          "lastVerified": "2026-11-18"
+          "lastVerified": "2026-12-12"
         },
         "sol": {
           "id": "openai-gpt-6-3-sol",
