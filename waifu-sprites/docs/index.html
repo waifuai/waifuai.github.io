@@ -25,7 +25,7 @@
 <meta property="og:site_name" content="WaifuAI">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Waifu Sprites Documentation | WaifuAI">
-<meta name="twitter:description" content="How Waifu Sprites works: video sprites with 12 states and 12 emotions, pictures, voices, memory and privacy.">
+<meta name="twitter:description" content="How Waifu Sprites works: video sprites with 12 states and 12 emotions, browser voices, memory and privacy.">
 <meta name="twitter:image" content="https://waifuai.github.io/waifu-sprites/og.png?v=522e138e82">
 <title>Waifu Sprites Documentation | WaifuAI</title>
 <link rel="stylesheet" href="/theme.css">
@@ -49,7 +49,7 @@
 
 <ul class="docs-hub">
 <li><a href="#what">What it is<span class="desc">— video sprites with 12 activity states and 12 emotions</span></a></li>
-<li><a href="#pictures">Pictures<span class="desc">— selfies and drawings painted into the chat</span></a></li>
+<li><a href="#pictures">Pictures<span class="desc">— generation retired; older pictures still readable</span></a></li>
 <li><a href="#talk">Talk to her<span class="desc">— browser voices, microphone input</span></a></li>
 <li><a href="#memory">Memory and personality<span class="desc">— about you, summaries, personalities, radio</span></a></li>
 <li><a href="#states">States and emotions<span class="desc">— when each clip plays</span></a></li>
@@ -66,7 +66,7 @@
 
 <section id="pictures">
 <h2>Pictures</h2>
-<p>Picture generation is unavailable in this build: the public image endpoint was retired. Chat replies are generated locally in the browser, can express any of the twelve sprite emotions, and are written in the voice of the persona you select. Visitors who add their own model key can use that provider instead. Voice input and speech output use the browser's own speech engines. Anonymous usage events — including the persona, emotion and reply pattern used by a local turn — still go to Google Analytics so the fallback's activity can be measured; message text is never sent.</p>
+<p>Picture generation is unavailable in this build: the public image endpoint was retired. Chat replies are generated locally in the browser, can express any of the twelve sprite emotions, and are written in the voice of the persona you select. Visitors who add their own model key can use that provider instead. Speech output uses the default TikTok voice unless you pick a browser voice in Settings; voice input uses your browser's speech recognition. Anonymous usage events — including the persona, emotion and reply pattern used by a local turn — still go to Google Analytics so the fallback's activity can be measured; message text is never sent.</p>
 </section>
 
 <section id="talk">
@@ -99,8 +99,8 @@
 <table>
 <thead><tr><th>Emotions</th></tr></thead>
 <tbody>
-<tr><td>happy, laughing, love, amazed</td></tr>
-<tr><td>curious, planning, triumphant</td></tr>
+<tr><td>happy, funny, love, amazed</td></tr>
+<tr><td>curious, planning, found_it</td></tr>
 <tr><td>empathetic, sorry, confused</td></tr>
 <tr><td>annoyed, overwhelmed</td></tr>
 </tbody>
@@ -111,13 +111,13 @@
 
 <section id="nonrepeat">
 <h2>Why she never repeats herself</h2>
-<p>Emotions are picked with <a href="/ransoc/">RANSOC</a>. Each emotion carries a weight that drops when it plays and recovers while others play. The same emotion never plays twice in a row; when the reply asks for the one just shown, a similar emotion plays instead, so <em>happy</em> may become <em>love</em> or <em>laughing</em>. Each clip also has an alternate take, and the player alternates between them.</p>
+<p>Emotions are picked with <a href="/ransoc/">RANSOC</a>. Each emotion carries a weight that drops when it plays and recovers while others play. The same emotion never plays twice in a row; when the reply asks for the one just shown, a similar emotion plays instead, so <em>happy</em> may become <em>love</em> or <em>funny</em>. Each clip also has an alternate take, and the player alternates between them.</p>
 </section>
 
 <section id="privacy">
 <h2>AI and privacy</h2>
 <ul>
-<li><strong>Built-in local replies</strong> (default): free, no key. Messages stay in the browser. Replies are assembled locally, can use any of the twelve sprite emotions, and follow the selected persona's voice.</li>
+<li><strong>Built-in local replies</strong> (default): free, no key. Messages stay in the browser. Replies are generated locally by a rule-based dialog engine in English and 32 other languages: it reflects what you say, remembers names and topics within the chat (reset on a new chat), can use any of the twelve sprite emotions, and follows the selected persona's voice.</li>
 <li><strong>Your own key</strong>: OpenRouter, Groq or any OpenAI-compatible endpoint. The key stays in your browser, and requests go straight to that provider. Pictures are unavailable, and voice transcription uses your browser's speech engine.</li>
 <li>The default TikTok voice sends reply text to an external speech service. Choosing a browser voice keeps speech on your device. Mute her to send nothing.</li>
 <li>Google Analytics still receives page views and anonymous interaction events, including each local turn's persona, emotion and pattern. Message text, API keys and chat history are never sent.</li>
