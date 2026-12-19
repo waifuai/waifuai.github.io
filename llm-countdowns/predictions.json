@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13",
+  "lastUpdated": "2026-12-19",
   "researchBaselines": {
     "openai": {
       "name": "GPT-6.3 Astra (Max)",
@@ -190,11 +190,11 @@
           "category": "light",
           "icon": "⚡",
           "stageColor": "#4facfe",
-          "status": "Not announced; Gemini 4 Neon itself went GA Nov 18 and is not yet scored on the AA index (checked Nov 19)",
+          "status": "Not announced; the 4.1 element naming is owner-directed (Nov 19), Neon (Nov 18) is the current fast-reasoning tier and is now scored on the AA v5.1 index (checked Dec 19)",
           "hypeScore": 88,
           "expectedGain": 2.0,
-          "explicitTargetDate": "2026-12-17T17:00:00.000Z",
-          "explicitWindowLabel": "Mid Dec 2026 (cadence estimate; low confidence)",
+          "explicitTargetDate": "2026-12-23T17:00:00.000Z",
+          "explicitWindowLabel": "Late Dec 2026 (cadence estimate; low confidence)",
           "cadenceDays": 35,
           "previousSlugs": [
             "gemini-4-flash",
@@ -202,19 +202,19 @@
             "gemini-4-neon"
           ],
           "baseline": {
-            "name": "Gemini 4 Hydrogen",
-            "intel": 53.9,
-            "releaseDate": "2026-11-12"
+            "name": "Gemini 4 Neon (Xhigh)",
+            "intel": 59,
+            "releaseDate": "2026-11-18"
           },
           "features": [
             "Google shipped Gemini 4 Neon (gemini-4-neon) on Nov 18, 2026 — GA per the Vertex Model Garden versions table ('Initial GA release'); it is the fast-reasoning tier that builds on Hydrogen with deeper reasoning, bringing quality close to Carbon at Flash-tier speed and cost, with a 1M-token context and Low/Medium/High (default)/XHigh thinking levels; the Gemini 4 Neon forecast is retired into this card",
-            "The AA catalog had not scored Neon at the Nov 19 check (759 rows, no neon row), so the measured anchor stays Hydrogen (53.9, Nov 12) until Neon is scored; Google's own positioning — quality close to Carbon, 60.0 on v5 — suggests the conservative scenario below may understate Neon's tier",
+            "Neon is now scored: the Dec 19 AA Data API free catalog (index v5.1, 812 rows) reads Gemini 4 Neon (Xhigh) at 59 (High 57, Medium 51, Low 39) — above Carbon (High) at 55 on the same index — so the light-line anchor moves from Hydrogen (53.9, v5.0.1) to Neon's measured 59",
             "The 4.1 successor naming is owner-directed (Nov 19), consistent with community 'Gemini 4.1' chatter; Google has not announced a 4.1 generation or a 4.1 Neon, and other leaked element names (Xenon, Oxygen) are unverified",
-            "The element family has shipped a model every 2-4 weeks since late September; the Dec 17 target is the first 35-day cadence slot after Dec 13, 2026 counted from the Hydrogen baseline (Nov 12), with no added buffer, not an announced date and not new Google evidence",
-            "The only observed same-index v5 light-line step is the +23.1 whole-generation jump (3.8 Flash 30.8 → Hydrogen 53.9); applied 1:1 it would project about 77, above Fable 5.2 (65) — moderated, so the +2 stays a conservative labeled scenario over the Hydrogen anchor (outlier moderated; independent estimate, not a benchmark)"
+            "The element family has shipped a model every 2-4 weeks since late September; the Dec 23 target is the first 35-day cadence slot after Dec 19, 2026 counted from the Neon baseline (Nov 18), with no added buffer, not an announced date and not new Google evidence",
+            "No Neon-slot predecessor exists on any index version (Neon is the first fast-reasoning element), so no same-slot delta can be observed; the +23.1 whole-generation v5.0.1 jump (3.8 Flash 30.8 → Hydrogen 53.9) applied to the 59 anchor would project about 82 — moderated, so the +2 stays a conservative labeled scenario over the Neon anchor (outlier moderated; independent estimate, not a benchmark)"
           ],
-          "source": "Primary sources checked Nov 19, 2026: Vertex AI Model Garden, https://console.cloud.google.com/agent-platform/publishers/google/model-garden/gemini-4-neon (versions table: gemini-4-neon 11/18/2026 GA 'Initial GA release'; fast reasoning model, builds on Hydrogen, near-Carbon quality at Flash-tier speed and cost); Gemini API changelog, https://aistudio.google.com/docs/changelog (re-checked Nov 19, 2026: no Neon GA entry yet — changelog lag); AA Data API free catalog fetched Nov 19, 2026 (index v5, 759 rows): no gemini-4-neon row yet, gemini-4-hydrogen 53.9. The 4.1 naming is owner-directed. Nov 12 gain review: AA Data API free catalog (v5.0.1) — superseded for this card by the Nov 19 re-review above (Neon release verified; delta unchanged).",
-          "lastVerified": "2026-11-19"
+          "source": "Primary sources checked Nov 19, 2026: Vertex AI Model Garden, https://console.cloud.google.com/agent-platform/publishers/google/model-garden/gemini-4-neon (versions table: gemini-4-neon 11/18/2026 GA 'Initial GA release'; fast reasoning model, builds on Hydrogen, near-Carbon quality at Flash-tier speed and cost); Gemini API changelog, https://aistudio.google.com/docs/changelog (re-checked Nov 19, 2026: no Neon GA entry yet — changelog lag); AA Data API free catalog fetched Nov 19, 2026 (index v5, 759 rows): no gemini-4-neon row yet, gemini-4-hydrogen 53.9. The 4.1 naming is owner-directed. Nov 12 gain review: AA Data API free catalog (v5.0.1) — superseded for this card by the Nov 19 re-review above (Neon release verified; delta unchanged). Dec 19, 2026 re-check: AA Data API free catalog (index v5.1, 812 rows) — gemini-4-neon (Xhigh) 59 (High 57, Medium 51, Low 39); the measured anchor moved from Hydrogen to Neon and the target re-gridded from the Neon baseline.",
+          "lastVerified": "2026-12-19"
         },
         "frontier": {
           "id": "google-gemini-4-1-carbon",
@@ -239,17 +239,18 @@
             "The Gemini 4 element series is complete: Argon (Sept 30), Carbon (Oct 28), Hydrogen (Nov 12) and Neon (Nov 18) are all GA, with Neon the fast-reasoning tier that builds on Hydrogen and brings quality close to Carbon at Flash-tier speed and cost (Vertex Model Garden)",
             "The 4.1 successor naming is owner-directed (Nov 19), consistent with community 'Gemini 4.1 Pro' chatter; Google has not announced a 4.1 generation, and the retired Gemini 5 label now redirects here — a full Gemini 5 generation jump remains the longer-term alternative if no 4.1 wave materializes",
             "Carbon is the flagship head: 60.0 on the v5 index in the Nov 19 AA catalog (default row; the retained anchor is 59.4 from its Oct 28 debut) versus Gemini 4 Argon at 50.4",
-            "The element family shipped Argon, Carbon, Hydrogen and Neon in seven weeks; the Dec 23 target is the first 28-day cadence slot after Dec 13, 2026 counted from Carbon (Oct 28), with no added buffer, not new Google evidence",
+            "The Dec 19 AA catalog moved to index v5.1 and reads Carbon (High) at 55 with Argon (High) unscored, so no matching-index v5.1 sibling pair exists; the 59.4 debut anchor and the +9.6 gain keep their v5.0.1 provenance (an index revision, not a re-measurement of the same index)",
+            "The element family shipped Argon, Carbon, Hydrogen and Neon in seven weeks; the Dec 23 target is the first 28-day cadence slot after Dec 19, 2026 counted from Carbon (Oct 28), with no added buffer, not new Google evidence",
             "The +9.6 gain repeats the observed same-index v5 sibling step from Argon (50.4) to Carbon (60.0), projecting about 69 over the retained 59.4 anchor — an independent scenario, not a benchmark or a Google claim (observed on v5.0.1)"
           ],
-          "source": "Element series verified first-party Nov 19, 2026: Vertex AI Model Garden, https://console.cloud.google.com/agent-platform/publishers/google/model-garden/gemini-4-neon (versions table: gemini-4-neon 11/18/2026 GA 'Initial GA release'; lineup table lists Neon/Carbon/Hydrogen/Argon GA with 3.8/3.7/3.5 Flash as previous workhorses); Gemini API changelog, https://aistudio.google.com/docs/changelog (re-checked Nov 19, 2026: no Neon GA entry yet — changelog lag); Carbon announcement and launch coverage Oct 28, 2026; Artificial Analysis, https://artificialanalysis.ai/models/gemini-4-carbon (checked Nov 1, 2026); AA Data API free catalog fetched Nov 19, 2026 (index v5, 759 rows): gemini-4-carbon 60.0, gemini-4-argon 50.4, no gemini-4-neon row yet. The 4.1 naming is owner-directed; Gemini 5 naming/timing was third-party rumor. Nov 12 gain review: AA Data API free catalog (v5.0.1) — superseded for this card by the Nov 19 re-review above (Argon->Carbon v5.0.1 sibling delta +9.6 re-confirmed, gemini-4-argon 50.4, gemini-4-carbon 60.0); launch comparison: https://www.datastudios.org/post/gemini-4-carbon-vs-gemini-4-argon-comparison",
           "baseline": {
             "name": "Gemini 4 Carbon (High)",
             "intel": 59.4,
             "releaseDate": "2026-10-28",
             "speed": 87.1
           },
-          "lastVerified": "2026-11-19"
+          "source": "Element series verified first-party Nov 19, 2026: Vertex AI Model Garden, https://console.cloud.google.com/agent-platform/publishers/google/model-garden/gemini-4-neon (versions table: gemini-4-neon 11/18/2026 GA 'Initial GA release'; lineup table lists Neon/Carbon/Hydrogen/Argon GA with 3.8/3.7/3.5 Flash as previous workhorses); Gemini API changelog, https://aistudio.google.com/docs/changelog (re-checked Nov 19, 2026: no Neon GA entry yet — changelog lag); Carbon announcement and launch coverage Oct 28, 2026; Artificial Analysis, https://artificialanalysis.ai/models/gemini-4-carbon (checked Nov 1, 2026); AA Data API free catalog fetched Nov 19, 2026 (index v5, 759 rows): gemini-4-carbon 60.0, gemini-4-argon 50.4, no gemini-4-neon row yet. The 4.1 naming is owner-directed; Gemini 5 naming/timing was third-party rumor. Nov 12 gain review: AA Data API free catalog (v5.0.1) — superseded for this card by the Nov 19 re-review above (Argon->Carbon v5.0.1 sibling delta +9.6 re-confirmed, gemini-4-argon 50.4, gemini-4-carbon 60.0); launch comparison: https://www.datastudios.org/post/gemini-4-carbon-vs-gemini-4-argon-comparison; Dec 19, 2026 re-check: AA Data API free catalog (index v5.1, 812 rows) — gemini-4-carbon (High) 55, gemini-4-argon unscored; no v5.1 sibling pair, v5.0.1 anchor retained.",
+          "lastVerified": "2026-12-19"
         },
         "argon": {
           "id": "google-gemini-4-1-argon",
@@ -275,39 +276,43 @@
             "Gemini 4 Argon (gemini-4-argon) launched Sept 30, 2026 as the first element flagship and is now listed as the 'Previous frontier model' in the Gemini lineup, with Carbon (Oct 28) holding the most-intelligent slot",
             "The 4.1 successor naming is owner-directed (Nov 19), consistent with community 'Gemini 4.1' chatter; Google has not announced a 4.1 generation or a 4.1 Argon, and a refresh of the superseded slot may never ship — the card rolls or retires when evidence lands",
             "The Nov 19 AA catalog reads Argon at 50.4 on v5 (default row; Medium 47.6) versus Carbon at 60.0 — an observed +9.6 flagship-family sibling step; a 4.1 Argon applying it 1:1 would project about 60, i.e. Carbon's current score as a catch-up ceiling, so the +2 stays the conservative labeled scenario (independent estimate, not a benchmark)",
-            "The Dec 23 target is the first 28-day cadence slot after Dec 13, 2026 counted from Argon (Sept 30), with no added buffer; the element family shipped Argon, Carbon, Hydrogen and Neon in seven weeks, and this is not new Google evidence"
+            "The Dec 19 AA catalog (index v5.1, 812 rows) leaves Argon unscored, so the 50.4 anchor keeps its v5.0.1 provenance; no same-index v5.1 pair exists for this line",
+            "The Dec 23 target is the first 28-day cadence slot after Dec 19, 2026 counted from Argon (Sept 30), with no added buffer; the element family shipped Argon, Carbon, Hydrogen and Neon in seven weeks, and this is not new Google evidence"
           ],
-          "source": "Primary sources checked Nov 19, 2026: Vertex AI Model Garden lineup, https://console.cloud.google.com/agent-platform/publishers/google/model-garden/gemini-4-neon (Argon listed GA as 'Previous frontier model'); Gemini API changelog, https://aistudio.google.com/docs/changelog (re-checked Nov 19, 2026: no 4.1 or new-element entry); AA Data API free catalog fetched Nov 19, 2026 (index v5, 759 rows): gemini-4-argon 50.4 (Medium 47.6), gemini-4-carbon 60.0, no 4.1 rows. The 4.1 naming is owner-directed; this card reclaims the retired gemini-4-1-argon forecast page (a redirect to gemini-5 since Nov 1). Nov 12 gain review: AA Data API free catalog (v5.0.1) — Argon delta re-read in the Nov 19 catalog above.",
-          "lastVerified": "2026-11-19"
+          "source": "Primary sources checked Nov 19, 2026: Vertex AI Model Garden lineup, https://console.cloud.google.com/agent-platform/publishers/google/model-garden/gemini-4-neon (Argon listed GA as 'Previous frontier model'); Gemini API changelog, https://aistudio.google.com/docs/changelog (re-checked Nov 19, 2026: no 4.1 or new-element entry); AA Data API free catalog fetched Nov 19, 2026 (index v5, 759 rows): gemini-4-argon 50.4 (Medium 47.6), gemini-4-carbon 60.0, no 4.1 rows. The 4.1 naming is owner-directed; this card reclaims the retired gemini-4-1-argon forecast page (a redirect to gemini-5 since Nov 1). Nov 12 gain review: AA Data API free catalog (v5.0.1) — Argon delta re-read in the Nov 19 catalog above. Dec 19, 2026 re-check: AA Data API free catalog (index v5.1, 812 rows) — gemini-4-argon unscored; the 50.4 anchor retains its v5.0.1 provenance.",
+          "lastVerified": "2026-12-19"
         },
-        "hydrogen": {
-          "id": "google-gemini-4-1-hydrogen",
-          "slug": "gemini-4-1-hydrogen",
-          "shortName": "Gemini 4.1 Hydrogen",
-          "predictedName": "Gemini 4.1 Hydrogen (speculative successor)",
-          "previewDetail": "The 4.1 label follows the owner-directed element convention; Google has not announced a Gemini 4.1 generation, and the next model in this slot could carry a different name.",
+        "helium": {
+          "id": "google-gemini-4-1-helium",
+          "slug": "gemini-4-1-helium",
+          "shortName": "Gemini 4.1 Helium",
+          "predictedName": "Gemini 4.1 Helium (speculative successor)",
+          "previewDetail": "The 4.1 label follows the owner-directed element convention; Google has not announced a next generation, and the successor could carry a different element or number. Helium itself launched without a generation number (model id gemini-helium).",
           "category": "light",
           "icon": "⚡",
           "stageColor": "#4facfe",
-          "status": "Not announced; the 4.1 element naming is owner-directed (Nov 19) and Gemini 4 Hydrogen (Nov 12) is the current high-throughput agentic model",
+          "status": "Gemini Helium released Dec 18, 2026; no successor name or date is established by the checked first-party sources, and the Jan 23 target is a single-interval estimate",
           "hypeScore": 86,
-          "expectedGain": 2.0,
-          "explicitTargetDate": "2026-12-17T17:00:00.000Z",
-          "explicitWindowLabel": "Mid Dec 2026 (cadence estimate; low confidence)",
-          "cadenceDays": 35,
+          "expectedGain": 5.0,
+          "explicitTargetDate": "2027-01-23T17:00:00.000Z",
+          "explicitWindowLabel": "Late Jan 2027 (single-interval estimate; low confidence)",
+          "cadenceDays": 36,
+          "previousSlugs": [
+            "gemini-4-1-hydrogen"
+          ],
           "baseline": {
-            "name": "Gemini 4 Hydrogen",
-            "intel": 53.9,
-            "releaseDate": "2026-11-12"
+            "name": "Gemini Helium (Xhigh)",
+            "intel": 55,
+            "releaseDate": "2026-12-18"
           },
           "features": [
-            "Gemini 4 Hydrogen (gemini-4-hydrogen) launched Nov 12, 2026 as the high-throughput, low-latency agentic tier — GA in AI Studio and the Gemini API, 1M-token context, $1.50/$7.50 per 1M, Low/Medium/High/XHigh thinking; Neon (Nov 18) builds on Hydrogen with deeper reasoning but occupies its own fast-reasoning slot rather than replacing it",
-            "The 4.1 successor naming is owner-directed (Nov 19), consistent with community 'Gemini 4.1' chatter; Google has not announced a 4.1 generation or a 4.1 Hydrogen",
-            "The Nov 19 AA catalog reads Hydrogen at 53.9 on v5 (default row; High 50.8, Medium 41.2, Low 26.9); no same-slot successor step exists, so the +2 stays a conservative labeled scenario (independent estimate, not a benchmark); the same measured anchor also backs the 4.1 Neon card until Neon itself is scored",
-            "The Dec 17 target is the first 35-day cadence slot after Dec 13, 2026 counted from Hydrogen (Nov 12), with no added buffer, not new Google evidence; the element family has shipped a model every 2-4 weeks since late September"
+            "Google shipped Gemini Helium (gemini-helium) on Dec 18, 2026 — GA per the Gemini platform model page versions table; it combines best-in-class intelligence with speed and efficiency for high-volume coding, document analysis, mixed-length video processing and parallel subagent workflows, matching Gemini Hydrogen's top intelligence score at the default thinking level while using over 40% fewer output tokens, with a unified 1,048,576-token window, long decodes and Office/OpenDocument file input; the speculative Gemini 4.1 Hydrogen forecast is retired into this card (its page redirects here)",
+            "The Dec 19 AA Data API free catalog (index v5.1, 812 rows) scores Gemini Helium (Xhigh) at 55 (High 50, Medium 40, Low 25, Minimal 21) versus Gemini 4 Hydrogen (Xhigh) at 50 on the same index and effort — an observed +5 same-slot step; the +5.0 gain repeats it as an independent estimate over the 55 anchor, not a benchmark",
+            "The 4.1 successor naming is owner-directed (Nov 19); Google has not announced a next generation, and Helium itself launched without a generation number (model id gemini-helium), so the successor could carry a different element or number. Carbon remains the head flagship; Neon (Xhigh) reads 59 on v5.1, above Carbon (High) at 55 on the same index",
+            "Repeating the 36-day interval from Hydrogen (Nov 12) to Helium (Dec 18) gives Jan 23, 2027; one interval is a weak forecasting basis, not an announced schedule. The 17:00 UTC target aligns the displayed date, not a verified launch hour."
           ],
-          "source": "Primary sources checked Nov 19, 2026: Vertex AI Model Garden lineup, https://console.cloud.google.com/agent-platform/publishers/google/model-garden/gemini-4-neon (Hydrogen listed GA as 'high-throughput, low-latency agentic frontier model'); Hydrogen GA entry Nov 12, 2026 in the Gemini API changelog, https://aistudio.google.com/docs/changelog; AA Data API free catalog fetched Nov 19, 2026 (index v5, 759 rows): gemini-4-hydrogen 53.9 (High 50.8, Medium 41.2, Low 26.9). The 4.1 naming is owner-directed. Nov 12 gain review: AA Data API free catalog (v5.0.1) — Hydrogen delta re-read in the Nov 19 catalog above.",
-          "lastVerified": "2026-11-19"
+          "source": "Primary sources checked Dec 19, 2026: Gemini platform model page, https://docs.cloud.google.com/gemini/platform/models/gemini/helium (versions table: gemini-helium, launch stage GA, release date December 18, 2026; matches Gemini Hydrogen's top intelligence score at the default thinking level with over 40% fewer output tokens; runs as a worker subagent under Neon or Carbon; unified 1,048,576-token window); Gemini platform model catalog, https://docs.cloud.google.com/gemini/platform/models/google-models (Helium listed as a core model); AA Data API free catalog fetched Dec 19, 2026 (index v5.1, 812 rows, 5 pages serially): gemini-helium (Xhigh) 55 (High 50, Medium 40, Low 25, Minimal 21), gemini-4-hydrogen (Xhigh) 50, gemini-4-neon (Xhigh) 59, gemini-4-carbon (High) 55, gemini-4-argon unscored. Nov 12 gain review: AA Data API free catalog (v5.0.1) — superseded for this card by the Dec 19 v5.1 review above (the Hydrogen->Helium delta is read on v5.1, not v5.0.1). The 4.1 Helium name and Jan 23 target are speculative extrapolations, not Google announcements.",
+          "lastVerified": "2026-12-19"
         }
       }
     },

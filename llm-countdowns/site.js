@@ -44,7 +44,7 @@
     month: "short", day: "numeric", year: "numeric", timeZone: "UTC",
   });
   const empty = document.createElement("p");
-  empty.textContent = "All predicted dates below have passed. Releases remain unconfirmed.";
+  empty.textContent = "All predicted dates have passed. Releases remain unconfirmed.";
   empty.hidden = true;
   const firstList = document.querySelector(".releases");
   if (firstList) {
@@ -59,7 +59,19 @@
 
   function refresh() {
     const currentDay = today();
-    // Keep all forecasts visible; elapsed estimates do not establish a release.
+    // Elapsed estimates leave the lists (owner decision Dec 19, 2026, superseding the
+    // Oct 20 retained-overdue rule): a passed date is not a release, and a stale
+    // countdown must not keep looking live. The forecast records and model pages stay.
+    for (const row of releases) {
+      row.hidden = targetOf(row) < currentDay;
+    }
+    for (const list of document.querySelectorAll(".releases")) {
+      const rows = list.querySelectorAll(".release");
+      const heading = list.previousElementSibling;
+      if (heading && heading.matches(".month")) {
+        heading.hidden = rows.length > 0 && Array.from(rows).every((row) => row.hidden);
+      }
+    }
     // Lists are already sorted; use the first current/future date for summaries.
     const next = releases.find((row) => targetOf(row) >= currentDay);
     empty.hidden = !releases.length || !!next;
