@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-23",
   "researchBaselines": {
     "openai": {
       "name": "GPT-6.3 Astra (Max)",
@@ -12,9 +12,9 @@
       "releaseDate": "2026-10-28"
     },
     "anthropic": {
-      "name": "Claude Opus 5.5",
-      "intel": 58.4,
-      "releaseDate": "2026-09-22"
+      "name": "Claude Opus 5.6 (Max)",
+      "intel": 65,
+      "releaseDate": "2026-12-21"
     },
     "meta": {
       "name": "Muse Wonder Full (max)",
@@ -32,10 +32,9 @@
       "releaseDate": "2026-11-16"
     },
     "deepseek": {
-      "name": "DeepSeek V4.1 Flash 1017 (max)",
-      "intel": 32.5,
-      "releaseDate": "2026-10-17",
-      "speed": 157.7
+      "name": "DeepSeek V4.1 Flash 1214 (Max)",
+      "intel": 38,
+      "releaseDate": "2026-12-14"
     },
     "mistral": {
       "name": "Mistral Large 4 (High)",
@@ -55,10 +54,12 @@
     },
     "minimax": {
       "name": "MiniMax M4",
+      "intel": 43,
       "releaseDate": "2026-12-04"
     },
     "zai": {
       "name": "GLM-5.4",
+      "intel": 37,
       "releaseDate": "2026-11-23"
     },
     "tencent": {
@@ -83,18 +84,18 @@
     "tencent": 120
   },
   "defaultIntel": {
-    "anthropic": 58.4,
+    "anthropic": 65,
     "openai": 64,
     "meta": 49.7,
     "xai": 35.0,
     "google": 59.4,
     "alibaba": 33.6,
-    "deepseek": 32.5,
+    "deepseek": 38,
     "mistral": 26.0,
     "kimi": 46.0,
     "xiaomi": 29.9,
-    "minimax": 28.9,
-    "zai": 31.7,
+    "minimax": 43,
+    "zai": 37,
     "tencent": 35
   },
   "labs": {
@@ -149,11 +150,11 @@
           "category": "frontier",
           "icon": "🟠",
           "stageColor": "#ffb300",
-          "status": "No Grok 4.8 launch or date found in the sources checked Nov 12; Musk has publicly said it is running late; revised judgment forecast, not an announced date",
+          "status": "No Grok 4.8 launch or date found in the sources checked Dec 23; Musk has publicly said it is running late; revised judgment forecast, not an announced date",
           "hypeScore": 98,
           "expectedGain": 4.5,
-          "explicitTargetDate": "2026-12-26T17:00:00.000Z",
-          "explicitWindowLabel": "Late Dec 2026 (cadence estimate; low confidence)",
+          "explicitTargetDate": "2027-01-27T17:00:00.000Z",
+          "explicitWindowLabel": "Late Jan 2027 (cadence estimate; low confidence)",
           "cadenceDays": 32,
           "baseline": {
             "name": "Grok 4.7",
@@ -162,15 +163,15 @@
             "speed": 67.6
           },
           "features": [
-            "The sources checked Nov 12 (docs.x.ai models and release notes, x.ai/news) still list Grok 4.7 as xAI's newest foundation model; no Grok 4.8 launch or schedule was found",
+            "The sources checked Dec 23 (docs.x.ai release notes, x.ai/news) still list Grok 4.7 as xAI's newest foundation model; no Grok 4.8 launch or schedule was found, and the Dec 14 release-notes entry is a ramp-limits API note, not a model",
             "Musk has publicly said Grok 4.8 is running late, prioritizing real-world usefulness over benchmark scores; Grok 4.9 and Grok 5 remain in training ahead of it without dates",
             "The Oct 20, Nov 5 and Nov 19 estimates passed without a matching launch; the dates since then were owner-requested buffers, not announced dates.",
-            "The Dec 26 target is the first 32-day cadence slot after Dec 13, 2026 counted from Grok 4.7 (Sept 21), with no added buffer; it is not new xAI evidence.",
+            "The Dec 26 cadence slot is skipped so no forecast lands in December 2026 (owner request Dec 23, 2026); the Jan 27, 2027 target is the next 32-day cadence slot counted from Grok 4.7 (Sept 21), with no added buffer, not new xAI evidence.",
             "Reported ~2.5-trillion-parameter specifications and the new C++ inference stack remain unconfirmed press reports, not xAI announcements",
-            "The 4.8 name is speculative. The +4.5 gain repeats the observed v5 leap from Grok 4.6 (Xhigh, 31.0) to Grok 4.7 (Xhigh, 35.5); independent estimate over the retained Grok 4.7 baseline (35), not a benchmark (AA Data API v5.0.1 catalog, Nov 12)."
+            "The 4.8 name is speculative. The +4.5 gain repeats the observed v5 leap from Grok 4.6 (Xhigh, 31.0) to Grok 4.7 (Xhigh, 35.5); independent estimate over the retained Grok 4.7 baseline (35), not a benchmark (AA Data API v5.0.1 catalog, Nov 12). The Dec 23 AA catalog (index v5.1, 827 rows) reads Grok 4.7 (Xhigh) 34; the retained 35 anchor keeps its v5 provenance."
           ],
-          "source": "https://docs.x.ai/developers/release-notes; https://docs.x.ai/developers/models; https://x.ai/news/grok-4-7 (checked Oct 22, 2026); Nov 12 re-check: docs.x.ai models/release notes and x.ai/news (Grok Bot 1.0, Nov 2, is a product update, not a foundation model); Nov 19 is a judgment forecast, not an announced date; Nov 12 gain review: AA Data API free catalog (v5.0.1)",
-          "lastVerified": "2026-11-12"
+          "source": "https://docs.x.ai/developers/release-notes; https://docs.x.ai/developers/models; https://x.ai/news/grok-4-7 (checked Oct 22, 2026); Nov 12 re-check: docs.x.ai models/release notes and x.ai/news (Grok Bot 1.0, Nov 2, is a product update, not a foundation model); Nov 19 is a judgment forecast, not an announced date; Nov 12 gain review: AA Data API free catalog (v5.0.1); Dec 23, 2026 re-check: https://docs.x.ai/developers/release-notes (no Grok 4.8; Dec 14 ramp-limits note only) and AA Data API free catalog (index v5.1, 827 rows): no grok-4-8 row, Grok 4.7 (Xhigh) 34; the Dec 26 slot is skipped so no forecast lands in Dec 2026 and the target is re-gridded to Jan 27, 2027",
+          "lastVerified": "2026-12-23"
         }
       }
     },
@@ -190,11 +191,11 @@
           "category": "light",
           "icon": "⚡",
           "stageColor": "#4facfe",
-          "status": "Not announced; the 4.1 element naming is owner-directed (Nov 19), Neon (Nov 18) is the current fast-reasoning tier and is now scored on the AA v5.1 index (checked Dec 19)",
+          "status": "Not announced; the 4.1 element naming is owner-directed (Nov 19), Neon (Nov 18) is the current fast-reasoning tier and is scored on the AA v5.1 index (re-read Dec 23)",
           "hypeScore": 88,
           "expectedGain": 2.0,
-          "explicitTargetDate": "2026-12-23T17:00:00.000Z",
-          "explicitWindowLabel": "Late Dec 2026 (cadence estimate; low confidence)",
+          "explicitTargetDate": "2027-01-27T17:00:00.000Z",
+          "explicitWindowLabel": "Late Jan 2027 (cadence estimate; low confidence)",
           "cadenceDays": 35,
           "previousSlugs": [
             "gemini-4-flash",
@@ -208,13 +209,13 @@
           },
           "features": [
             "Google shipped Gemini 4 Neon (gemini-4-neon) on Nov 18, 2026 — GA per the Vertex Model Garden versions table ('Initial GA release'); it is the fast-reasoning tier that builds on Hydrogen with deeper reasoning, bringing quality close to Carbon at Flash-tier speed and cost, with a 1M-token context and Low/Medium/High (default)/XHigh thinking levels; the Gemini 4 Neon forecast is retired into this card",
-            "Neon is now scored: the Dec 19 AA Data API free catalog (index v5.1, 812 rows) reads Gemini 4 Neon (Xhigh) at 59 (High 57, Medium 51, Low 39) — above Carbon (High) at 55 on the same index — so the light-line anchor moves from Hydrogen (53.9, v5.0.1) to Neon's measured 59",
+            "Neon is scored: the Dec 23 AA Data API free catalog (index v5.1, 827 rows) reads Gemini 4 Neon (Xhigh) at 59 (High 57, Medium 51, Low 39) — above Carbon (High) at 55 on the same index — so the light-line anchor moved from Hydrogen (53.9, v5.0.1) to Neon's measured 59 on Dec 19",
             "The 4.1 successor naming is owner-directed (Nov 19), consistent with community 'Gemini 4.1' chatter; Google has not announced a 4.1 generation or a 4.1 Neon, and other leaked element names (Xenon, Oxygen) are unverified",
-            "The element family has shipped a model every 2-4 weeks since late September; the Dec 23 target is the first 35-day cadence slot after Dec 19, 2026 counted from the Neon baseline (Nov 18), with no added buffer, not an announced date and not new Google evidence",
+            "The element family has shipped a model every 2-4 weeks since late September; the Dec 23, 2026 cadence slot falls on the update date, so the Jan 27, 2027 target is the first 35-day cadence slot after Dec 23, 2026 counted from the Neon baseline (Nov 18), with no added buffer, not an announced date and not new Google evidence",
             "No Neon-slot predecessor exists on any index version (Neon is the first fast-reasoning element), so no same-slot delta can be observed; the +23.1 whole-generation v5.0.1 jump (3.8 Flash 30.8 → Hydrogen 53.9) applied to the 59 anchor would project about 82 — moderated, so the +2 stays a conservative labeled scenario over the Neon anchor (outlier moderated; independent estimate, not a benchmark)"
           ],
-          "source": "Primary sources checked Nov 19, 2026: Vertex AI Model Garden, https://console.cloud.google.com/agent-platform/publishers/google/model-garden/gemini-4-neon (versions table: gemini-4-neon 11/18/2026 GA 'Initial GA release'; fast reasoning model, builds on Hydrogen, near-Carbon quality at Flash-tier speed and cost); Gemini API changelog, https://aistudio.google.com/docs/changelog (re-checked Nov 19, 2026: no Neon GA entry yet — changelog lag); AA Data API free catalog fetched Nov 19, 2026 (index v5, 759 rows): no gemini-4-neon row yet, gemini-4-hydrogen 53.9. The 4.1 naming is owner-directed. Nov 12 gain review: AA Data API free catalog (v5.0.1) — superseded for this card by the Nov 19 re-review above (Neon release verified; delta unchanged). Dec 19, 2026 re-check: AA Data API free catalog (index v5.1, 812 rows) — gemini-4-neon (Xhigh) 59 (High 57, Medium 51, Low 39); the measured anchor moved from Hydrogen to Neon and the target re-gridded from the Neon baseline.",
-          "lastVerified": "2026-12-19"
+          "source": "Primary sources checked Nov 19, 2026: Vertex AI Model Garden, https://console.cloud.google.com/agent-platform/publishers/google/model-garden/gemini-4-neon (versions table: gemini-4-neon 11/18/2026 GA 'Initial GA release'; fast reasoning model, builds on Hydrogen, near-Carbon quality at Flash-tier speed and cost); Gemini API changelog, https://aistudio.google.com/docs/changelog (re-checked Nov 19, 2026: no Neon GA entry yet — changelog lag); AA Data API free catalog fetched Nov 19, 2026 (index v5, 759 rows): no gemini-4-neon row yet, gemini-4-hydrogen 53.9. The 4.1 naming is owner-directed. Nov 12 gain review: AA Data API free catalog (v5.0.1) — superseded for this card by the Nov 19 re-review above (Neon release verified; delta unchanged). Dec 19, 2026 re-check: AA Data API free catalog (index v5.1, 812 rows) — gemini-4-neon (Xhigh) 59 (High 57, Medium 51, Low 39); the measured anchor moved from Hydrogen to Neon and the target re-gridded from the Neon baseline. Dec 23, 2026 re-read: AA Data API free catalog (index v5.1, 827 rows) — gemini-4-neon (Xhigh) 59 unchanged; the Dec 23 slot falls on the update date, target re-gridded to Jan 27, 2027.",
+          "lastVerified": "2026-12-23"
         },
         "frontier": {
           "id": "google-gemini-4-1-carbon",
@@ -228,8 +229,8 @@
           "status": "Not announced; the 4.1 element naming is owner-directed (Nov 19), Carbon remains the newest flagship, and reports describe employees testing a model beyond Carbon with a 2027 expectation",
           "hypeScore": 92,
           "expectedGain": 9.6,
-          "explicitTargetDate": "2026-12-23T17:00:00.000Z",
-          "explicitWindowLabel": "Late Dec 2026 (cadence estimate; low confidence)",
+          "explicitTargetDate": "2027-01-20T17:00:00.000Z",
+          "explicitWindowLabel": "Mid Jan 2027 (cadence estimate; low confidence)",
           "cadenceDays": 28,
           "previousSlugs": [
             "gemini-5",
@@ -239,8 +240,8 @@
             "The Gemini 4 element series is complete: Argon (Sept 30), Carbon (Oct 28), Hydrogen (Nov 12) and Neon (Nov 18) are all GA, with Neon the fast-reasoning tier that builds on Hydrogen and brings quality close to Carbon at Flash-tier speed and cost (Vertex Model Garden)",
             "The 4.1 successor naming is owner-directed (Nov 19), consistent with community 'Gemini 4.1 Pro' chatter; Google has not announced a 4.1 generation, and the retired Gemini 5 label now redirects here — a full Gemini 5 generation jump remains the longer-term alternative if no 4.1 wave materializes",
             "Carbon is the flagship head: 60.0 on the v5 index in the Nov 19 AA catalog (default row; the retained anchor is 59.4 from its Oct 28 debut) versus Gemini 4 Argon at 50.4",
-            "The Dec 19 AA catalog moved to index v5.1 and reads Carbon (High) at 55 with Argon (High) unscored, so no matching-index v5.1 sibling pair exists; the 59.4 debut anchor and the +9.6 gain keep their v5.0.1 provenance (an index revision, not a re-measurement of the same index)",
-            "The element family shipped Argon, Carbon, Hydrogen and Neon in seven weeks; the Dec 23 target is the first 28-day cadence slot after Dec 19, 2026 counted from Carbon (Oct 28), with no added buffer, not new Google evidence",
+            "The Dec 23 AA catalog (index v5.1, 827 rows) reads Carbon (High) at 55 with Argon (High) unscored, so no matching-index v5.1 sibling pair exists; the 59.4 debut anchor and the +9.6 gain keep their v5.0.1 provenance (an index revision, not a re-measurement of the same index)",
+            "The element family shipped Argon, Carbon, Hydrogen and Neon in seven weeks; the Dec 23, 2026 cadence slot falls on the update date, so the Jan 20, 2027 target is the first 28-day cadence slot after Dec 23, 2026 counted from Carbon (Oct 28), with no added buffer, not new Google evidence",
             "The +9.6 gain repeats the observed same-index v5 sibling step from Argon (50.4) to Carbon (60.0), projecting about 69 over the retained 59.4 anchor — an independent scenario, not a benchmark or a Google claim (observed on v5.0.1)"
           ],
           "baseline": {
@@ -249,8 +250,8 @@
             "releaseDate": "2026-10-28",
             "speed": 87.1
           },
-          "source": "Element series verified first-party Nov 19, 2026: Vertex AI Model Garden, https://console.cloud.google.com/agent-platform/publishers/google/model-garden/gemini-4-neon (versions table: gemini-4-neon 11/18/2026 GA 'Initial GA release'; lineup table lists Neon/Carbon/Hydrogen/Argon GA with 3.8/3.7/3.5 Flash as previous workhorses); Gemini API changelog, https://aistudio.google.com/docs/changelog (re-checked Nov 19, 2026: no Neon GA entry yet — changelog lag); Carbon announcement and launch coverage Oct 28, 2026; Artificial Analysis, https://artificialanalysis.ai/models/gemini-4-carbon (checked Nov 1, 2026); AA Data API free catalog fetched Nov 19, 2026 (index v5, 759 rows): gemini-4-carbon 60.0, gemini-4-argon 50.4, no gemini-4-neon row yet. The 4.1 naming is owner-directed; Gemini 5 naming/timing was third-party rumor. Nov 12 gain review: AA Data API free catalog (v5.0.1) — superseded for this card by the Nov 19 re-review above (Argon->Carbon v5.0.1 sibling delta +9.6 re-confirmed, gemini-4-argon 50.4, gemini-4-carbon 60.0); launch comparison: https://www.datastudios.org/post/gemini-4-carbon-vs-gemini-4-argon-comparison; Dec 19, 2026 re-check: AA Data API free catalog (index v5.1, 812 rows) — gemini-4-carbon (High) 55, gemini-4-argon unscored; no v5.1 sibling pair, v5.0.1 anchor retained.",
-          "lastVerified": "2026-12-19"
+          "source": "Element series verified first-party Nov 19, 2026: Vertex AI Model Garden, https://console.cloud.google.com/agent-platform/publishers/google/model-garden/gemini-4-neon (versions table: gemini-4-neon 11/18/2026 GA 'Initial GA release'; lineup table lists Neon/Carbon/Hydrogen/Argon GA with 3.8/3.7/3.5 Flash as previous workhorses); Gemini API changelog, https://aistudio.google.com/docs/changelog (re-checked Nov 19, 2026: no Neon GA entry yet — changelog lag); Carbon announcement and launch coverage Oct 28, 2026; Artificial Analysis, https://artificialanalysis.ai/models/gemini-4-carbon (checked Nov 1, 2026); AA Data API free catalog fetched Nov 19, 2026 (index v5, 759 rows): gemini-4-carbon 60.0, gemini-4-argon 50.4, no gemini-4-neon row yet. The 4.1 naming is owner-directed; Gemini 5 naming/timing was third-party rumor. Nov 12 gain review: AA Data API free catalog (v5.0.1) — superseded for this card by the Nov 19 re-review above (Argon->Carbon v5.0.1 sibling delta +9.6 re-confirmed, gemini-4-argon 50.4, gemini-4-carbon 60.0); launch comparison: https://www.datastudios.org/post/gemini-4-carbon-vs-gemini-4-argon-comparison; Dec 19, 2026 re-check: AA Data API free catalog (index v5.1, 812 rows) — gemini-4-carbon (High) 55, gemini-4-argon unscored; no v5.1 sibling pair, v5.0.1 anchor retained. Dec 23, 2026 re-read: AA Data API free catalog (index v5.1, 827 rows) — gemini-4-carbon (High) 55, gemini-4-argon unscored; the Dec 23 slot falls on the update date, target re-gridded to Jan 20, 2027.",
+          "lastVerified": "2026-12-23"
         },
         "argon": {
           "id": "google-gemini-4-1-argon",
@@ -264,8 +265,8 @@
           "status": "Not announced; the 4.1 element naming is owner-directed (Nov 19) and Argon is listed as the previous frontier model in the Gemini lineup",
           "hypeScore": 84,
           "expectedGain": 2.0,
-          "explicitTargetDate": "2026-12-23T17:00:00.000Z",
-          "explicitWindowLabel": "Late Dec 2026 (cadence estimate; low confidence)",
+          "explicitTargetDate": "2027-01-20T17:00:00.000Z",
+          "explicitWindowLabel": "Mid Jan 2027 (cadence estimate; low confidence)",
           "cadenceDays": 28,
           "baseline": {
             "name": "Gemini 4 Argon (High)",
@@ -276,11 +277,11 @@
             "Gemini 4 Argon (gemini-4-argon) launched Sept 30, 2026 as the first element flagship and is now listed as the 'Previous frontier model' in the Gemini lineup, with Carbon (Oct 28) holding the most-intelligent slot",
             "The 4.1 successor naming is owner-directed (Nov 19), consistent with community 'Gemini 4.1' chatter; Google has not announced a 4.1 generation or a 4.1 Argon, and a refresh of the superseded slot may never ship — the card rolls or retires when evidence lands",
             "The Nov 19 AA catalog reads Argon at 50.4 on v5 (default row; Medium 47.6) versus Carbon at 60.0 — an observed +9.6 flagship-family sibling step; a 4.1 Argon applying it 1:1 would project about 60, i.e. Carbon's current score as a catch-up ceiling, so the +2 stays the conservative labeled scenario (independent estimate, not a benchmark)",
-            "The Dec 19 AA catalog (index v5.1, 812 rows) leaves Argon unscored, so the 50.4 anchor keeps its v5.0.1 provenance; no same-index v5.1 pair exists for this line",
-            "The Dec 23 target is the first 28-day cadence slot after Dec 19, 2026 counted from Argon (Sept 30), with no added buffer; the element family shipped Argon, Carbon, Hydrogen and Neon in seven weeks, and this is not new Google evidence"
+            "The Dec 23 AA catalog (index v5.1, 827 rows) leaves Argon unscored, so the 50.4 anchor keeps its v5.0.1 provenance; no same-index v5.1 pair exists for this line",
+            "The Dec 23, 2026 cadence slot falls on the update date; the Jan 20, 2027 target is the first 28-day cadence slot after Dec 23, 2026 counted from Argon (Sept 30), with no added buffer; the element family shipped Argon, Carbon, Hydrogen and Neon in seven weeks, and this is not new Google evidence"
           ],
-          "source": "Primary sources checked Nov 19, 2026: Vertex AI Model Garden lineup, https://console.cloud.google.com/agent-platform/publishers/google/model-garden/gemini-4-neon (Argon listed GA as 'Previous frontier model'); Gemini API changelog, https://aistudio.google.com/docs/changelog (re-checked Nov 19, 2026: no 4.1 or new-element entry); AA Data API free catalog fetched Nov 19, 2026 (index v5, 759 rows): gemini-4-argon 50.4 (Medium 47.6), gemini-4-carbon 60.0, no 4.1 rows. The 4.1 naming is owner-directed; this card reclaims the retired gemini-4-1-argon forecast page (a redirect to gemini-5 since Nov 1). Nov 12 gain review: AA Data API free catalog (v5.0.1) — Argon delta re-read in the Nov 19 catalog above. Dec 19, 2026 re-check: AA Data API free catalog (index v5.1, 812 rows) — gemini-4-argon unscored; the 50.4 anchor retains its v5.0.1 provenance.",
-          "lastVerified": "2026-12-19"
+          "source": "Primary sources checked Nov 19, 2026: Vertex AI Model Garden lineup, https://console.cloud.google.com/agent-platform/publishers/google/model-garden/gemini-4-neon (Argon listed GA as 'Previous frontier model'); Gemini API changelog, https://aistudio.google.com/docs/changelog (re-checked Nov 19, 2026: no 4.1 or new-element entry); AA Data API free catalog fetched Nov 19, 2026 (index v5, 759 rows): gemini-4-argon 50.4 (Medium 47.6), gemini-4-carbon 60.0, no 4.1 rows. The 4.1 naming is owner-directed; this card reclaims the retired gemini-4-1-argon forecast page (a redirect to gemini-5 since Nov 1). Nov 12 gain review: AA Data API free catalog (v5.0.1) — Argon delta re-read in the Nov 19 catalog above. Dec 19, 2026 re-check: AA Data API free catalog (index v5.1, 812 rows) — gemini-4-argon unscored; the 50.4 anchor retains its v5.0.1 provenance. Dec 23, 2026 re-read: AA Data API free catalog (index v5.1, 827 rows) — gemini-4-argon still unscored; the Dec 23 slot falls on the update date, target re-gridded to Jan 20, 2027.",
+          "lastVerified": "2026-12-23"
         },
         "helium": {
           "id": "google-gemini-4-1-helium",
@@ -307,12 +308,12 @@
           },
           "features": [
             "Google shipped Gemini Helium (gemini-helium) on Dec 18, 2026 — GA per the Gemini platform model page versions table; it combines best-in-class intelligence with speed and efficiency for high-volume coding, document analysis, mixed-length video processing and parallel subagent workflows, matching Gemini Hydrogen's top intelligence score at the default thinking level while using over 40% fewer output tokens, with a unified 1,048,576-token window, long decodes and Office/OpenDocument file input; the speculative Gemini 4.1 Hydrogen forecast is retired into this card (its page redirects here)",
-            "The Dec 19 AA Data API free catalog (index v5.1, 812 rows) scores Gemini Helium (Xhigh) at 55 (High 50, Medium 40, Low 25, Minimal 21) versus Gemini 4 Hydrogen (Xhigh) at 50 on the same index and effort — an observed +5 same-slot step; the +5.0 gain repeats it as an independent estimate over the 55 anchor, not a benchmark",
+            "The Dec 23 AA Data API free catalog (index v5.1, 827 rows) re-reads Gemini Helium (Xhigh) at 55 (High 50, Medium 40, Low 25, Minimal 21) versus Gemini 4 Hydrogen (Xhigh) at 50 on the same index and effort — an observed +5 same-slot step; the +5.0 gain repeats it as an independent estimate over the 55 anchor, not a benchmark",
             "The 4.1 successor naming is owner-directed (Nov 19); Google has not announced a next generation, and Helium itself launched without a generation number (model id gemini-helium), so the successor could carry a different element or number. Carbon remains the head flagship; Neon (Xhigh) reads 59 on v5.1, above Carbon (High) at 55 on the same index",
             "Repeating the 36-day interval from Hydrogen (Nov 12) to Helium (Dec 18) gives Jan 23, 2027; one interval is a weak forecasting basis, not an announced schedule. The 17:00 UTC target aligns the displayed date, not a verified launch hour."
           ],
-          "source": "Primary sources checked Dec 19, 2026: Gemini platform model page, https://docs.cloud.google.com/gemini/platform/models/gemini/helium (versions table: gemini-helium, launch stage GA, release date December 18, 2026; matches Gemini Hydrogen's top intelligence score at the default thinking level with over 40% fewer output tokens; runs as a worker subagent under Neon or Carbon; unified 1,048,576-token window); Gemini platform model catalog, https://docs.cloud.google.com/gemini/platform/models/google-models (Helium listed as a core model); AA Data API free catalog fetched Dec 19, 2026 (index v5.1, 812 rows, 5 pages serially): gemini-helium (Xhigh) 55 (High 50, Medium 40, Low 25, Minimal 21), gemini-4-hydrogen (Xhigh) 50, gemini-4-neon (Xhigh) 59, gemini-4-carbon (High) 55, gemini-4-argon unscored. Nov 12 gain review: AA Data API free catalog (v5.0.1) — superseded for this card by the Dec 19 v5.1 review above (the Hydrogen->Helium delta is read on v5.1, not v5.0.1). The 4.1 Helium name and Jan 23 target are speculative extrapolations, not Google announcements.",
-          "lastVerified": "2026-12-19"
+          "source": "Primary sources checked Dec 19, 2026: Gemini platform model page, https://docs.cloud.google.com/gemini/platform/models/gemini/helium (versions table: gemini-helium, launch stage GA, release date December 18, 2026; matches Gemini Hydrogen's top intelligence score at the default thinking level with over 40% fewer output tokens; runs as a worker subagent under Neon or Carbon; unified 1,048,576-token window); Gemini platform model catalog, https://docs.cloud.google.com/gemini/platform/models/google-models (Helium listed as a core model); AA Data API free catalog fetched Dec 19, 2026 (index v5.1, 812 rows, 5 pages serially): gemini-helium (Xhigh) 55 (High 50, Medium 40, Low 25, Minimal 21), gemini-4-hydrogen (Xhigh) 50, gemini-4-neon (Xhigh) 59, gemini-4-carbon (High) 55, gemini-4-argon unscored. Nov 12 gain review: AA Data API free catalog (v5.0.1) — superseded for this card by the Dec 19 v5.1 review above (the Hydrogen->Helium delta is read on v5.1, not v5.0.1). Dec 23, 2026 re-read: AA Data API free catalog (index v5.1, 827 rows) — gemini-helium (Xhigh) 55, gemini-4-hydrogen (Xhigh) 50, gemini-4-neon (Xhigh) 59, gemini-4-carbon (High) 55, gemini-4-argon unscored (unchanged). The 4.1 Helium name and Jan 23 target are speculative extrapolations, not Google announcements.",
+          "lastVerified": "2026-12-23"
         }
       }
     },
@@ -323,33 +324,37 @@
       ],
       "models": {
         "frontier": {
-          "id": "anthropic-claude-opus-5-6",
-          "slug": "claude-opus-5-6",
-          "shortName": "Claude Opus 5.6",
-          "predictedName": "Claude Opus 5.6 / Opus 5.7",
+          "id": "anthropic-claude-opus-5-7",
+          "slug": "claude-opus-5-7",
+          "shortName": "Claude Opus 5.7",
+          "predictedName": "Claude Opus 5.7 / Opus 6 (speculative successor)",
+          "previewDetail": "The 5.7 label is a speculative placeholder; the next Opus version could carry a different number or name.",
           "category": "frontier",
           "icon": "🟣",
           "stageColor": "#9d4edd",
-          "status": "No Claude Opus 5.6 release/date found in the sources checked Nov 1; current 5.5 Opus, Sonnet and Haiku are released",
+          "status": "Claude Opus 5.6 released Dec 21, 2026; no Opus 5.7 release or date is established by the checked first-party sources",
           "hypeScore": 95,
-          "expectedGain": 14.9,
-          "explicitTargetDate": "2027-01-20T17:00:00.000Z",
-          "explicitWindowLabel": "Mid Jan 2027 (cadence estimate)",
-          "cadenceDays": 60,
+          "expectedGain": 10.0,
+          "explicitTargetDate": "2027-03-21T17:00:00.000Z",
+          "explicitWindowLabel": "Late Mar 2027 (single-interval estimate; low confidence)",
+          "cadenceDays": 90,
+          "previousSlugs": [
+            "claude-opus-5-6"
+          ],
           "baseline": {
-            "name": "Claude Opus 5.5",
-            "intel": 58.4,
-            "releaseDate": "2026-09-22",
-            "speed": 97.3
+            "name": "Claude Opus 5.6 (Max)",
+            "intel": 65,
+            "releaseDate": "2026-12-21"
           },
           "features": [
-            "Opus has shipped every 6 to 10 weeks in 2026: 4.6 (Feb 5), 4.7 (Apr 16), 4.8 (May 28), 5 (Jul 24) and 5.5 (Sept 22)",
-            "Major versions are much further apart: Opus 4 (May 2025) to Opus 5 (Jul 2026) took about 14 months with five point releases in between (4.1, 4.5, 4.6, 4.7, 4.8), so a Claude 6 this year is unlikely",
-            "The Jan 20 target is the first 60-day cadence slot after Dec 13, 2026 counted from Opus 5.5 (Sept 22), with no added buffer; no Opus schedule was rechecked in this focused review.",
-            "Opus 5.5 read 58.4 at the Nov 1 review (the Nov 12 AA API catalog shows 59.1); Fable 5.2's measured 65 leads Anthropic's lineup. The +14.9 gain repeats the observed v5 leap from Opus 5 (max, 44.2) to Opus 5.5 (max, 59.1); independent estimate over the retained 58.4 anchor, not a family-lead claim (AA Data API v5.0.1 catalog, Nov 12)."
+            "Anthropic released Claude Opus 5.6 (claude-opus-5-6) and Claude Sonnet 5.6 on Dec 21, 2026, available the same day on all platforms (AWS, Google Cloud, Microsoft Foundry); Opus 5.6 is positioned for complex coding, knowledge work and interactive artifacts, priced the same as Opus 5.5 at $4/$20 per million tokens",
+            "Opus has shipped every 6 to 10 weeks in 2026: 4.6 (Feb 5), 4.7 (Apr 16), 4.8 (May 28), 5 (Jul 24), 5.5 (Sept 22) and 5.6 (Dec 21); major versions are much further apart, so a Claude 6 remains the longer-term alternative",
+            "The Dec 23 AA Data API free catalog (index v5.1, 827 rows) scores Claude Opus 5.6 (Max) at 65 versus Claude Opus 5.5 (Max) at 55 on the same index and effort — an observed +10.0 same-index, same-effort step; the +10.0 gain repeats it over the 65 anchor as an independent estimate, projecting 75.0, not a benchmark",
+            "Repeating the 90-day interval from Opus 5.5 (Sept 22) to Opus 5.6 (Dec 21) gives Mar 21, 2027; one interval is a weak forecasting basis, not an announced schedule. The 17:00 UTC target aligns the displayed date, not a verified launch hour; no added buffer",
+            "Claude Fable 5.2 remains a separate line (65 on v5.0.1; 62 on v5.1); Opus 5.6 at 65 is the new lab head on v5.1"
           ],
-          "source": "Anthropic release history (Artificial Analysis API v2, re-read Nov 1, 2026); release-status review Nov 1, 2026: https://www.anthropic.com/system-cards; Nov 12, 2026 re-check: https://www.anthropic.com/news and https://platform.claude.com/docs/en/models (no Opus 5.6); Fable 5.2 score: https://artificialanalysis.ai/models/claude-fable-5-2; Nov 12 gain review: AA Data API free catalog (v5.0.1)",
-          "lastVerified": "2026-11-12"
+          "source": "Anthropic announcement: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 (Dec 21, 2026: Claude Opus 5.6 and Sonnet 5.6 available today on all platforms; claude-opus-5-6; $4/$20; cites AA Intelligence Index v5.1 65); https://www.anthropic.com/news (Dec 21 entry); AA Data API free catalog fetched Dec 23, 2026 (index v5.1, 827 rows, 5 pages serially): claude-opus-5-6 (Max) 65 (Xhigh 62, High 61, Medium 59, Low 59), claude-opus-5-5 (Max) 55, claude-sonnet-5-6 (Max) 59, claude-sonnet-5-5 (Max) 52, claude-fable-5-2 (Max) 62. The Opus 5.7 name and Mar 21 target are speculative extrapolations, not Anthropic announcements. Nov 12 gain review: AA Data API free catalog (v5.0.1)",
+          "lastVerified": "2026-12-23"
         },
         "fable": {
           "id": "anthropic-claude-fable-5-5",
@@ -382,33 +387,37 @@
           "lastVerified": "2026-11-12"
         },
         "sonnet": {
-          "id": "anthropic-claude-sonnet-5-6",
-          "slug": "claude-sonnet-5-6",
-          "shortName": "Claude Sonnet 5.6",
-          "predictedName": "Claude Sonnet 5.6 / Sonnet 5.7",
+          "id": "anthropic-claude-sonnet-5-7",
+          "slug": "claude-sonnet-5-7",
+          "shortName": "Claude Sonnet 5.7",
+          "predictedName": "Claude Sonnet 5.7 / Sonnet 5.8 (speculative successor)",
+          "previewDetail": "The 5.7 label is a speculative placeholder; the next Sonnet version could carry a different number or name.",
           "category": "frontier",
           "icon": "🟣",
           "stageColor": "#9d4edd",
-          "status": "No Claude Sonnet 5.6 release/date found in the sources checked Nov 1; current 5.5 Opus, Sonnet and Haiku are released",
+          "status": "Claude Sonnet 5.6 released Dec 21, 2026; no Sonnet 5.7 release or date is established by the checked first-party sources",
           "hypeScore": 90,
-          "expectedGain": 3.0,
-          "explicitTargetDate": "2026-12-27T17:00:00.000Z",
-          "explicitWindowLabel": "Late Dec 2026 (cadence estimate)",
-          "cadenceDays": 90,
+          "expectedGain": 7.0,
+          "explicitTargetDate": "2027-03-15T17:00:00.000Z",
+          "explicitWindowLabel": "Mid Mar 2027 (single-interval estimate; low confidence)",
+          "cadenceDays": 84,
+          "previousSlugs": [
+            "claude-sonnet-5-6"
+          ],
           "baseline": {
-            "name": "Claude Sonnet 5.5",
-            "intel": 54.2,
-            "releaseDate": "2026-09-28",
-            "speed": 136.0
+            "name": "Claude Sonnet 5.6 (Max)",
+            "intel": 59,
+            "releaseDate": "2026-12-21"
           },
           "features": [
-            "Sonnet ships less often than Opus: 4.5 (Sept 29, 2025), 4.6 (Feb 17), 5 (Jun 30) and 5.5 (Sept 28), so every 3 to 5 months",
-            "Sonnet usually lands within about two weeks of the matching Opus (Opus 4.6 Feb 5 then Sonnet Feb 17; Opus 5.5 Sept 22 then Sonnet Sept 28); the Dec 27 target is Sonnet's own grid slot: the first 90-day cadence slot after Dec 13, 2026 counted from Sonnet 5.5 (Sept 28), with no added buffer, so it may move with the Opus 5.6 forecast",
-            "Sonnet skipped Opus 4.7 and 4.8, so it may skip 5.6 too and wait for a later version, which would push this further into 2027",
-            "Sonnet 5.5 (54.2 on the v5 index, $2/$10) is only 4.2 points under Opus 5.5 and runs about 40% faster. Sonnet 5 (max) has no v5 score in the Nov 12 AA API catalog, so no same-index v5 delta exists. Launch coverage reports Sonnet 5.5 at 56 vs Sonnet 5 at 38 on v4.3.2 (+18) - a catch-up leap that, applied about 1:1, would project about 72, above Opus 5.5 (59.1) and Fable 5.2 (65). That is implausible for a mid-tier Sonnet, so the +3 stays a conservative labeled scenario, not a measured gain (outlier moderated)."
+            "Anthropic released Claude Sonnet 5.6 (claude-sonnet-5-6) alongside Opus 5.6 on Dec 21, 2026, available on all platforms and the new default model on claude.ai's Free plan; priced the same as Sonnet 5.5 at $2/$10 per million tokens",
+            "Sonnet ships less often than Opus: 4.5 (Sept 29, 2025), 4.6 (Feb 17), 5 (Jun 30), 5.5 (Sept 28) and 5.6 (Dec 21); the 5.6 release arrived alongside Opus 5.6 rather than lagging it",
+            "The Dec 23 AA Data API free catalog (index v5.1, 827 rows) scores Claude Sonnet 5.6 (Max) at 59 versus Claude Sonnet 5.5 (Max) at 52 on the same index and effort — an observed +7.0 same-index, same-effort step; the +7.0 gain repeats it over the 59 anchor as an independent estimate, projecting 66.0, not a benchmark. Anthropic's announcement cites an AA Intelligence Index of 61 for Sonnet 5.6; the free catalog's Max row reads 59, which is the retained anchor",
+            "Repeating the 84-day interval from Sonnet 5.5 (Sept 28) to Sonnet 5.6 (Dec 21) gives Mar 15, 2027; one interval is a weak forecasting basis, not an announced schedule. The 17:00 UTC target aligns the displayed date, not a verified launch hour; no added buffer",
+            "The prior +3.0 conservative scenario (moderated from the old-index Sonnet 5->5.5 launch leap) is retired in favor of the observed v5.1 pair"
           ],
-          "source": "Anthropic Sonnet 5.5 launch (Sept 28, 2026) & release history (Artificial Analysis API v2, re-read Nov 1, 2026); release-status review Nov 1, 2026: https://www.anthropic.com/system-cards; Nov 12 gain review: AA Data API free catalog (v5.0.1); old-index launch delta (owner deep-research, Nov 12): Sonnet 5->5.5 +18 (38->56) on v4.3.2, https://www.thelec.net/news/articleView.html?idxno=14250 (catch-up outlier; not applied 1:1)",
-          "lastVerified": "2026-11-12"
+          "source": "Anthropic announcement: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 (Dec 21, 2026: Claude Opus 5.6 and Sonnet 5.6 available today on all platforms; claude-sonnet-5-6; $2/$10; free-plan default; cites AA Intelligence Index 61); https://www.anthropic.com/news (Dec 21 entry); AA Data API free catalog fetched Dec 23, 2026 (index v5.1, 827 rows, 5 pages serially): claude-sonnet-5-6 (Max) 59 (Xhigh 57, High 54, Medium 49, Low 46), claude-sonnet-5-5 (Max) 52. The Sonnet 5.7 name and Mar 15 target are speculative extrapolations, not Anthropic announcements. Nov 12 gain review: AA Data API free catalog (v5.0.1); old-index launch delta (owner deep-research, Nov 12): Sonnet 5->5.5 +18 (38->56) on v4.3.2, https://www.thelec.net/news/articleView.html?idxno=14250 (retired from this card)",
+          "lastVerified": "2026-12-23"
         }
       }
     },
@@ -456,11 +465,11 @@
           "category": "light",
           "icon": "⚡",
           "stageColor": "#00f2fe",
-          "status": "Speculative Flash tier of Qwen 4; the Nov 11 Qwen4-Max-Preview is Max-tier only and does not establish a Flash release, and Qoder's Qoduck alias remains undisclosed",
+          "status": "Speculative Flash tier of Qwen 4; no Qwen4 Flash listing or announcement found (Dec 23 AA catalog), and Qoder's Qoduck alias remains undisclosed",
           "hypeScore": 90,
           "expectedGain": 2.0,
-          "explicitTargetDate": "2026-12-29T17:00:00.000Z",
-          "explicitWindowLabel": "Late Dec 2026 (cadence estimate; low confidence)",
+          "explicitTargetDate": "2027-01-23T17:00:00.000Z",
+          "explicitWindowLabel": "Late Jan 2027 (cadence estimate; low confidence)",
           "cadenceDays": 25,
           "baseline": {
             "name": "Qwen3.8-Flash-Next",
@@ -470,12 +479,12 @@
           "features": [
             "Would succeed Qwen3.8-Flash-Next, the architecture preview released Aug 26, 2026",
             "The Nov 12 AA API catalog shows Qwen3.8-Flash-Next at 28.6 (v5), but no earlier Flash generation is scored, so no same-index delta exists; the +2 stays a conservative labeled scenario. The baseline anchor is unchanged (gains-only review).",
-            "The Sept 22 official roadmap names the Qwen 4 family, not a Flash release. This tier name is speculative; the Dec 29 target is the first 25-day cadence slot after Dec 13, 2026 counted from Qwen3.8-Flash-Next (Aug 26), with no added buffer.",
-            "Qoder's official notice checked Nov 12 leaves Qoduck's identity undisclosed; the Nov 7-11 promotion window is not a Qwen release date. Alibaba's Model Studio model list shows qwen4-max-preview only — no qwen4-flash listing or announcement.",
+            "The Sept 22 official roadmap names the Qwen 4 family, not a Flash release. This tier name is speculative; the Dec 29 cadence slot is skipped so no forecast lands in December 2026 (owner request Dec 23), and the Jan 23, 2027 target is the next 25-day cadence slot counted from Qwen3.8-Flash-Next (Aug 26), with no added buffer.",
+            "Qoder's official notice checked Nov 12 leaves Qoduck's identity undisclosed; the Nov 7-11 promotion window is not a Qwen release date. Alibaba's Model Studio model list shows qwen4-max-preview only — no qwen4-flash listing or announcement. The Dec 23 AA catalog (index v5.1, 827 rows) has no qwen4-flash row; Qwen4 35B A3B (Dec 4, 2026, Xhigh 24) is a small open Qwen4 model, not a Flash-tier listing.",
             "Expected to use the same hybrid attention design as the Flash-Next preview (Gated DeltaNet with Qwen Sparse Attention)"
           ],
-          "source": "Primary-source review Nov 12, 2026: https://www.alibabacloud.com/help/en/model-studio/qwen4-max-preview and https://www.alibabacloud.com/help/en/model-studio/models (Max-tier preview only; no Flash listing); https://docs.qoder.com/events/qoduck-free (Qoduck identity undisclosed; Nov 7-11 promotion window in Singapore time); https://www.alibabacloud.com/en/press-room/alibaba-unveils-roadmap-on-full-stack-ai-strategy (Sept 22 training/roadmap announcement). Neither page verifies Qoduck = Qwen 4 Flash or a Flash release date. The Nov 1 forecast and Flash-Next baseline are unchanged; no benchmark refresh was performed.; Nov 12 gain review: AA Data API free catalog (v5.0.1)",
-          "lastVerified": "2026-11-12"
+          "source": "Primary-source review Nov 12, 2026: https://www.alibabacloud.com/help/en/model-studio/qwen4-max-preview and https://www.alibabacloud.com/help/en/model-studio/models (Max-tier preview only; no Flash listing); https://docs.qoder.com/events/qoduck-free (Qoduck identity undisclosed; Nov 7-11 promotion window in Singapore time); https://www.alibabacloud.com/en/press-room/alibaba-unveils-roadmap-on-full-stack-ai-strategy (Sept 22 training/roadmap announcement). Neither page verifies Qoduck = Qwen 4 Flash or a Flash release date. The Nov 1 forecast and Flash-Next baseline are unchanged; no benchmark refresh was performed.; Nov 12 gain review: AA Data API free catalog (v5.0.1); Dec 23, 2026 re-read: AA Data API free catalog (index v5.1, 827 rows) — no qwen4-flash row, Qwen4 35B A3B (Xhigh) 24, Qwen3.8-Flash-Next unscored; the Dec 29 slot is skipped so no forecast lands in Dec 2026, target re-gridded to Jan 23, 2027",
+          "lastVerified": "2026-12-23"
         }
       }
     },
@@ -659,37 +668,9 @@
           "category": "frontier",
           "icon": "🟦",
           "stageColor": "#00e676",
-          "status": "Speculative Spark successor; no numbered Spark release found Dec 21 — Meta's newest numbered Spark is still 1.3. Meta shipped differently named models since: Muse Ember 1.1 (Dec 8) and Muse Glimmer 1.5 (Dec 18), after Wonder/Wonder Full Oct 12, Spark Open Oct 15 and Ember Nov 9",
+          "status": "Speculative Spark successor; no numbered Spark release found Dec 23 — Meta's newest numbered Spark is still 1.3. Meta shipped differently named models since: Muse Ember 1.1 (Dec 8) and Muse Glimmer 1.5 (Dec 18), after Wonder/Wonder Full Oct 12, Spark Open Oct 15 and Ember Nov 9",
           "hypeScore": 70,
           "expectedGain": 2.6,
-          "explicitTargetDate": "2026-12-23T17:00:00.000Z",
-          "explicitWindowLabel": "Late Dec 2026 (cadence estimate; very low confidence)",
-          "cadenceDays": 28,
-          "baseline": {
-            "name": "Muse Spark 1.3",
-            "intel": 36.4,
-            "releaseDate": "2026-09-02"
-          },
-          "features": [
-            "Meta released Muse Wonder and Muse Wonder Full on Oct 12, Muse Spark Open (Xhigh) on Oct 15, Muse Ember on Nov 9, Muse Ember 1.1 on Dec 8 and Muse Glimmer 1.5 on Dec 18 — none carries the numbered 1.4 label; the Dec 21 re-check of Meta's research blog still lists Spark 1.3 as the newest numbered Spark",
-            "No official Muse Spark 1.4 launch or schedule was found in the checked Meta sources (Nov 12); the future Spark version label remains speculative",
-            "The Dec 23 target is the first 28-day cadence slot after Dec 13, 2026 counted from Spark 1.3 (Sept 2), with no added buffer; neither Wonder, Spark Open nor Ember establishes a monthly numbered-Spark schedule.",
-            "Very-low-confidence scenario; the Spark line may not follow these labels or dates. Spark 1.2/1.1/1.0 have no v5 score in the Nov 12 AA API catalog, so no same-index v5 delta exists. Launch coverage reports Spark 1.3 at 61 vs Spark 1.2 at 57 (Xhigh) on v4.1.1 (+4, +7%); scaling that onto the retained Spark 1.3 anchor (36.4) gives +2.6, projecting about 39 - lower than the prior +5 scenario (scaled from v4.1.1, not a v5 benchmark). Muse Ember (36, max) sits below Wonder Full (49.7) and does not reset the Spark baseline."
-          ],
-          "source": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/ (Oct 12, 2026; checked Oct 22); https://research.meta.ai/blog/muse-ember (Nov 9, 2026 release; checked Nov 12); https://artificialanalysis.ai/models/releases/muse-ember (36 on the v5 index); Nov 12 re-check: no numbered Spark 1.4 launch or schedule; revised Spark date/version are judgment assumptions, not Meta guidance; Nov 12 gain review: AA Data API free catalog (v5.0.1); old-index launch delta (owner deep-research, Nov 12): Spark 1.2->1.3 +4 (57->61 Xhigh) on v4.1.1, https://artificialanalysis.ai/articles/muse-spark-1-2; Dec 21, 2026 re-check: https://research.meta.ai/blog/ (no numbered Spark 1.4 entry; Muse Ember 1.1 Dec 8 and Muse Glimmer 1.5 Dec 18 are differently named releases) and AA Data API free catalog (index v5.1, 812 rows): no muse-spark-1-4 row, Muse Spark 1.3 (Max/Xhigh) unscored",
-          "lastVerified": "2026-12-21"
-        },
-        "frontier": {
-          "id": "meta-muse-spark-1-5",
-          "slug": "muse-spark-1-5",
-          "shortName": "Muse Spark 1.5",
-          "predictedName": "Muse Spark 1.5 / Muse Spark 2",
-          "category": "frontier",
-          "icon": "🟦",
-          "stageColor": "#00e676",
-          "status": "Speculative Spark successor; no numbered Spark release found Dec 21 — Meta's newest numbered Spark is still 1.3. Meta shipped differently named models since: Muse Ember 1.1 (Dec 8) and Muse Glimmer 1.5 (Dec 18), after Wonder/Wonder Full Oct 12, Spark Open Oct 15 and Ember Nov 9",
-          "hypeScore": 65,
-          "expectedGain": 10.0,
           "explicitTargetDate": "2027-01-20T17:00:00.000Z",
           "explicitWindowLabel": "Mid Jan 2027 (cadence estimate; very low confidence)",
           "cadenceDays": 28,
@@ -699,13 +680,41 @@
             "releaseDate": "2026-09-02"
           },
           "features": [
-            "Meta released Muse Wonder and Muse Wonder Full on Oct 12, Muse Spark Open on Oct 15, Muse Ember on Nov 9, Muse Ember 1.1 on Dec 8 and Muse Glimmer 1.5 on Dec 18; none of these announcements identifies a numbered Spark 1.4 or 1.5, and the Dec 21 re-check of Meta's research blog still lists Spark 1.3 as the newest numbered Spark",
-            "No official Muse Spark 1.5 launch or schedule was found in the checked Meta sources (Dec 21); the future Spark version label remains speculative",
-            "The Jan 20, 2027 target is the 28-day cadence slot after the Spark 1.4 forecast (Dec 23) — the next grid slot counted from Spark 1.3 (Sept 2), with no added buffer. A sequential Spark release cannot share the 1.4 slot (owner correction Dec 21, 2026); both the sequence and interval remain assumptions, independent of the Spark 1.4 card.",
-            "Very-low-confidence scenario; the Spark line may not follow these labels or dates. With no scored Spark predecessor on any v5-family index (unscored in the Nov 12 v5.0.1 catalog and still unscored on v5.1 in the Dec 21 catalog), the +10 stays a conservative labeled two-step scenario over Spark 1.3 (36.4), not a measured gain."
+            "Meta released Muse Wonder and Muse Wonder Full on Oct 12, Muse Spark Open (Xhigh) on Oct 15, Muse Ember on Nov 9, Muse Ember 1.1 on Dec 8 and Muse Glimmer 1.5 on Dec 18 — none carries the numbered 1.4 label; the Dec 23 re-check of Meta's research blog still lists Spark 1.3 as the newest numbered Spark, and the Dec 23 AA catalog (index v5.1, 827 rows) scores Muse Ember 1.1 (Max) 37 and Muse Glimmer 1.5 (Xhigh) 31 with Spark 1.3 still unscored",
+            "No official Muse Spark 1.4 launch or schedule was found in the checked Meta sources (Nov 12); the future Spark version label remains speculative",
+            "The Dec 23, 2026 cadence slot falls on the update date, so the Jan 20, 2027 target is the first 28-day cadence slot after Dec 23, 2026 counted from Spark 1.3 (Sept 2), with no added buffer; neither Wonder, Spark Open, Ember nor Glimmer establishes a monthly numbered-Spark schedule.",
+            "Very-low-confidence scenario; the Spark line may not follow these labels or dates. Spark 1.2/1.1/1.0 have no v5 score in the Nov 12 AA API catalog, so no same-index v5 delta exists. Launch coverage reports Spark 1.3 at 61 vs Spark 1.2 at 57 (Xhigh) on v4.1.1 (+4, +7%); scaling that onto the retained Spark 1.3 anchor (36.4) gives +2.6, projecting about 39 - lower than the prior +5 scenario (scaled from v4.1.1, not a v5 benchmark). Muse Ember (36, max) and Muse Ember 1.1 (37) sit below Wonder Full (49.7) and do not reset the Spark baseline."
           ],
-          "source": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/ (Oct 12, 2026; checked Oct 22); https://research.meta.ai/blog/muse-ember (Nov 9, 2026 release; checked Nov 12); Nov 12 re-check: no numbered Spark 1.5 launch or schedule; revised Spark date/version are judgment assumptions, not Meta guidance; Nov 12 gain review: AA Data API free catalog (v5.0.1); Dec 21, 2026 re-check: https://research.meta.ai/blog/ (no numbered Spark 1.5 entry; Muse Ember 1.1 Dec 8 and Muse Glimmer 1.5 Dec 18 are differently named releases) and AA Data API free catalog (index v5.1, 812 rows): no muse-spark-1-5 row, Muse Spark 1.3 (Max/Xhigh) unscored",
-          "lastVerified": "2026-12-21"
+          "source": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/ (Oct 12, 2026; checked Oct 22); https://research.meta.ai/blog/muse-ember (Nov 9, 2026 release; checked Nov 12); https://artificialanalysis.ai/models/releases/muse-ember (36 on the v5 index); Nov 12 re-check: no numbered Spark 1.4 launch or schedule; revised Spark date/version are judgment assumptions, not Meta guidance; Nov 12 gain review: AA Data API free catalog (v5.0.1); old-index launch delta (owner deep-research, Nov 12): Spark 1.2->1.3 +4 (57->61 Xhigh) on v4.1.1, https://artificialanalysis.ai/articles/muse-spark-1-2; Dec 21, 2026 re-check: https://research.meta.ai/blog/ (no numbered Spark 1.4 entry; Muse Ember 1.1 Dec 8 and Muse Glimmer 1.5 Dec 18 are differently named releases) and AA Data API free catalog (index v5.1, 812 rows): no muse-spark-1-4 row, Muse Spark 1.3 (Max/Xhigh) unscored; Dec 23, 2026 re-check: https://research.meta.ai/blog/ (no numbered Spark 1.4 entry) and AA Data API free catalog (index v5.1, 827 rows): no muse-spark-1-4 row, Muse Spark 1.3 (Max/Xhigh) unscored, Muse Ember 1.1 (Max) 37, Muse Glimmer 1.5 (Xhigh) 31; Dec 23 slot falls on the update date, target re-gridded to Jan 20, 2027",
+          "lastVerified": "2026-12-23"
+        },
+        "frontier": {
+          "id": "meta-muse-spark-1-5",
+          "slug": "muse-spark-1-5",
+          "shortName": "Muse Spark 1.5",
+          "predictedName": "Muse Spark 1.5 / Muse Spark 2",
+          "category": "frontier",
+          "icon": "🟦",
+          "stageColor": "#00e676",
+          "status": "Speculative Spark successor; no numbered Spark release found Dec 23 — Meta's newest numbered Spark is still 1.3. Meta shipped differently named models since: Muse Ember 1.1 (Dec 8) and Muse Glimmer 1.5 (Dec 18), after Wonder/Wonder Full Oct 12, Spark Open Oct 15 and Ember Nov 9",
+          "hypeScore": 65,
+          "expectedGain": 10.0,
+          "explicitTargetDate": "2027-02-17T17:00:00.000Z",
+          "explicitWindowLabel": "Mid Feb 2027 (cadence estimate; very low confidence)",
+          "cadenceDays": 28,
+          "baseline": {
+            "name": "Muse Spark 1.3",
+            "intel": 36.4,
+            "releaseDate": "2026-09-02"
+          },
+          "features": [
+            "Meta released Muse Wonder and Muse Wonder Full on Oct 12, Muse Spark Open on Oct 15, Muse Ember on Nov 9, Muse Ember 1.1 on Dec 8 and Muse Glimmer 1.5 on Dec 18; none of these announcements identifies a numbered Spark 1.4 or 1.5, and the Dec 23 re-check of Meta's research blog still lists Spark 1.3 as the newest numbered Spark, with the Dec 23 AA catalog (index v5.1, 827 rows) scoring Muse Ember 1.1 (Max) 37 and Muse Glimmer 1.5 (Xhigh) 31 while Spark 1.3 stays unscored",
+            "No official Muse Spark 1.5 launch or schedule was found in the checked Meta sources (Dec 23); the future Spark version label remains speculative",
+            "The Feb 17, 2027 target is the 28-day cadence slot after the Spark 1.4 forecast (Jan 20, 2027) — the next grid slot counted from Spark 1.3 (Sept 2), with no added buffer. A sequential Spark release cannot share the 1.4 slot (owner correction Dec 21, 2026); both the sequence and interval remain assumptions, independent of the Spark 1.4 card.",
+            "Very-low-confidence scenario; the Spark line may not follow these labels or dates. With no scored Spark predecessor on any v5-family index (unscored in the Nov 12 v5.0.1 catalog and still unscored on v5.1 in the Dec 23 catalog), the +10 stays a conservative labeled two-step scenario over Spark 1.3 (36.4), not a measured gain."
+          ],
+          "source": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/ (Oct 12, 2026; checked Oct 22); https://research.meta.ai/blog/muse-ember (Nov 9, 2026 release; checked Nov 12); Nov 12 re-check: no numbered Spark 1.5 launch or schedule; revised Spark date/version are judgment assumptions, not Meta guidance; Nov 12 gain review: AA Data API free catalog (v5.0.1); Dec 21, 2026 re-check: https://research.meta.ai/blog/ (no numbered Spark 1.5 entry; Muse Ember 1.1 Dec 8 and Muse Glimmer 1.5 Dec 18 are differently named releases) and AA Data API free catalog (index v5.1, 812 rows): no muse-spark-1-5 row, Muse Spark 1.3 (Max/Xhigh) unscored; Dec 23, 2026 re-check: https://research.meta.ai/blog/ (no numbered Spark 1.5 entry) and AA Data API free catalog (index v5.1, 827 rows): no muse-spark-1-5 row, Muse Spark 1.3 (Max/Xhigh) unscored, Muse Ember 1.1 (Max) 37, Muse Glimmer 1.5 (Xhigh) 31; target re-gridded to Feb 17, 2027 (28 days after the Spark 1.4 forecast)",
+          "lastVerified": "2026-12-23"
         }
       }
     },
@@ -720,11 +729,12 @@
           "id": "kimi-k3-2",
           "slug": "kimi-k3-2",
           "shortName": "Kimi K3.2",
-          "predictedName": "Kimi K3.2 (speculative successor)",
+          "predictedName": "Kimi K3.2 Pro / K3.3 (speculative successor)",
+          "previewDetail": "Kimi K3.2 Flash shipped Dec 21-22, 2026 as the first Flash tier; this card tracks the frontier successor to K3.1 Pro, which Kimi still calls its strongest model. The next flagship label could be K3.2 Pro or a different version.",
           "category": "frontier",
           "icon": "🌙",
           "stageColor": "#a855f7",
-          "status": "Speculative successor label; Kimi K3.1 Pro launched Oct 23, with no K3.2 name or launch schedule found in the sources checked Nov 12, 2026",
+          "status": "Kimi K3.2 Flash released Dec 21-22 (first Flash tier, AA 43 on v5.1); K3.1 Pro remains the flagship and no K3.2 Pro or K3.3 name or date is announced",
           "hypeScore": 88,
           "expectedGain": 11.5,
           "explicitTargetDate": "2027-01-30T09:00:00.000Z",
@@ -738,13 +748,14 @@
           },
           "features": [
             "Kimi Code dates the K3.1 Pro and Pro Highspeed rollout to Oct 23, 2026; the research blog is dated Oct 24. The old Oct 29 K3.1 forecast is retired",
-            "K3.2 is a speculative placeholder for a future model, not an announced Moonshot product name; another K3.1 variant or a different version could arrive first",
-            "Kimi K3 launched Jul 16 and K3.1 Pro Oct 23, a 99-day gap. Repeating that single interval gives Jan 30, 2027; this is a low-confidence estimate, not an established schedule",
-            "Artificial Analysis displays 46 (v5) and about 29 tokens/s for K3.1 Pro. K3 (max) has no v5 score in the Nov 12 AA API catalog (only K3 Low at 17.4, a different effort), so no same-index v5 delta exists. Launch coverage reports K3.1 Pro at 55 vs K3 at 44 on v4.3.2 (+11, +25%); scaling that percentage onto the retained 46 anchor gives +11.5, projecting about 57.5 (scaled from v4.3.2 - scenario, not a v5 benchmark).",
+            "Kimi K3.2 Flash shipped Dec 21-22, 2026 (Kimi blog dated Dec 22; AA release_date 2026-12-21) as Kimi's first Flash tier: 1M context, native image/video input, API access and open weights promised in the coming weeks; Kimi says K3.1 Pro is still stronger on demanding tasks. The Dec 23 AA catalog (index v5.1, 827 rows) scores K3.2 Flash 43 and K3.1 Pro (Max) 43, so the Flash tier does not displace the K3.1 Pro flagship or reset this card's v5.0.1 anchor (46)",
+            "K3.2 Pro / K3.3 is a speculative placeholder for a future flagship, not an announced Moonshot product name; another K3.1 variant or a different version could arrive first",
+            "Kimi K3 launched Jul 16 and K3.1 Pro Oct 23, a 99-day gap. Repeating that single interval gives Jan 30, 2027; this is a low-confidence estimate, not an established schedule; no added buffer",
+            "Artificial Analysis displays 46 (v5) and about 29 tokens/s for K3.1 Pro. K3 (max) has no v5 score in the Nov 12 AA API catalog (only K3 Low at 17.4, a different effort), so no same-index v5 delta exists. Launch coverage reports K3.1 Pro at 55 vs K3 at 44 on v4.3.2 (+11, +25%); scaling that percentage onto the retained 46 anchor gives +11.5, projecting about 57.5 (scaled from v4.3.2 - scenario, not a v5 benchmark). The Dec 23 v5.1 catalog reads K3.1 Pro (Max) 43 and K3.2 Flash 43; the retained 46 anchor keeps its v5.0.1 provenance.",
             "K3.1 Pro and Highspeed are already available through Kimi products and API. The Nov 4 full-weights milestone appears met: the official moonshotai/Kimi-K3.1-Pro Hugging Face repository is public (checked Nov 12; commit history Nov 2-5). That is distribution of the released model, not a new-model forecast"
           ],
-          "source": "Checked Oct 26, 2026: Kimi Code release notes (Oct 23 rollout), https://www.kimi.com/code/docs/en/kimi-code/whats-new.html; Kimi research index (Oct 24 blog date), https://www.kimi.com/en/blog/; K3.1 Pro announcement, https://www.kimi.com/en/blog/kimi-k3-1-pro; Artificial Analysis displayed score/speed re-read Nov 1, 2026 (v5), https://artificialanalysis.ai/models/kimi-k3-1-pro; Nov 12 re-check: official full weights public at https://huggingface.co/moonshotai/Kimi-K3.1-Pro (commits Nov 2-5), no K3.2 announcement. Jan 30 and the K3.2 label are our speculative extrapolation from the Jul 16 to Oct 23 gap, not a Moonshot announcement; Nov 12 gain review: AA Data API free catalog (v5.0.1); old-index launch delta (owner deep-research, Nov 12): K3->K3.1 Pro +11 (44->55) on v4.3.2, https://the-decoder.com/chinese-ai-model-kimi-k3-1-pro-is-closing-in-on-anthropics-claude-opus-5-5/",
-          "lastVerified": "2026-11-12"
+          "source": "Checked Oct 26, 2026: Kimi Code release notes (Oct 23 rollout), https://www.kimi.com/code/docs/en/kimi-code/whats-new.html; Kimi research index (Oct 24 blog date), https://www.kimi.com/en/blog/; K3.1 Pro announcement, https://www.kimi.com/en/blog/kimi-k3-1-pro; Artificial Analysis displayed score/speed re-read Nov 1, 2026 (v5), https://artificialanalysis.ai/models/kimi-k3-1-pro; Nov 12 re-check: official full weights public at https://huggingface.co/moonshotai/Kimi-K3.1-Pro (commits Nov 2-5), no K3.2 announcement. Jan 30 and the K3.2 label are our speculative extrapolation from the Jul 16 to Oct 23 gap, not a Moonshot announcement; Nov 12 gain review: AA Data API free catalog (v5.0.1); old-index launch delta (owner deep-research, Nov 12): K3->K3.1 Pro +11 (44->55) on v4.3.2, https://the-decoder.com/chinese-ai-model-kimi-k3-1-pro-is-closing-in-on-anthropics-claude-opus-5-5/; Dec 23, 2026 re-check: Kimi K3.2 Flash blog, https://www.kimi.com/en/blog/kimi-k3-2-flash (dated 2026-12-22; first Flash tier; K3.1 Pro still stronger; API/weights coming weeks) and AA Data API free catalog (index v5.1, 827 rows): kimi-k3-2-flash 43, kimi-k3-1-pro (Max) 43; no K3.2 Pro or K3.3 row",
+          "lastVerified": "2026-12-23"
         }
       }
     },
@@ -762,26 +773,25 @@
           "category": "frontier",
           "icon": "👑",
           "stageColor": "#ff007a",
-          "status": "V4.1 Pro remains named-but-undated; the Dec 10 target is an owner-requested buffer with the official change log still showing no Pro release (checked Nov 12)",
+          "status": "V4.1 Pro remains named-but-undated; the official change log still shows no Pro release, while V4.1 Flash moved to the 1214 checkpoint on Dec 14 (checked Dec 23)",
           "hypeScore": 90,
           "expectedGain": 5.8,
-          "explicitTargetDate": "2027-01-05T17:00:00.000Z",
-          "explicitWindowLabel": "Early Jan 2027 (cadence estimate; low confidence)",
+          "explicitTargetDate": "2027-01-23T17:00:00.000Z",
+          "explicitWindowLabel": "Late Jan 2027 (cadence estimate; low confidence)",
           "cadenceDays": 40,
           "baseline": {
-            "name": "DeepSeek V4.1 Flash 1017 (max)",
-            "intel": 32.5,
-            "releaseDate": "2026-10-17",
-            "speed": 157.7
+            "name": "DeepSeek V4.1 Flash 1214 (Max)",
+            "intel": 38,
+            "releaseDate": "2026-12-14"
           },
           "features": [
-            "DeepSeek released V4.1 Flash 1017 on Oct 17, updating the API, web and app without changing the API identifier or pricing",
+            "DeepSeek released the V4.1 Flash 1214 checkpoint on Dec 14, 2026, live across web, app and API under the unchanged deepseek-flash identifier and pricing; it improves agentic coding, computer use and project building over the 1017 checkpoint (official change log)",
             "The Sept 10 announcement names V4.1 Pro as a future release; old V4 Pro traffic was redirected to Flash 'until V4.1 Pro launches', and the reversal of the planned V4 Pro retirement confirms Pro is still coming",
-            "A social-media rumor of a Nov 1 launch did not materialize, and the Nov 12 re-check of the official change log still shows no Pro release. The Jan 5 target is the first 40-day cadence slot after Dec 13, 2026 counted from V4.1 Flash 1017 (Oct 17), with no added buffer, a judgment estimate, not an announced schedule.",
-            "V4.1 Flash 1017 (max) reads 32.5 on the v5 index. The Pro-tier predecessor V4 Pro 0424 has no v5 score in the Nov 12 AA API catalog (only the cross-tier V4 Pro 0813 at 23.1 is scored), so no same-tier v5 delta exists. Launch coverage reports V4 Pro 0813 at 53 vs V4 Pro 0424 at 45 on v4.1.1 (+8, +17.8%); scaling that Pro-generation percentage onto the retained Flash 1017 anchor (32.5) gives +5.8, projecting about 38.3 - a cross-tier scenario, not a v5 benchmark (scaled from v4.1.1)."
+            "A social-media rumor of a Nov 1 launch did not materialize, and the Dec 23 re-check of the official change log still shows no Pro release. The Jan 23, 2027 target is the first 40-day cadence slot after Dec 23, 2026 counted from the 1214 checkpoint (Dec 14), with no added buffer, a judgment estimate, not an announced schedule.",
+            "The Dec 23 AA Data API free catalog (index v5.1, 827 rows) scores V4.1 Flash 1214 (Max) at 38 versus 1017 (Max) at 31 on the same index and effort — an observed +7.0 checkpoint step. The Pro-tier predecessor V4 Pro 0424 has no v5 score, so no same-tier delta exists; the +5.8 keeps the owner-approved old-index Pro-generation scaling (+17.8% from V4 Pro 0424 45 -> 0813 53 on v4.1.1) applied to the 38 anchor as a conservative labeled scenario, projecting 43.8 — a cross-tier scenario, not a v5 benchmark"
           ],
-          "source": "https://api-docs.deepseek.com/updates/ (Oct 17 update; re-checked Nov 12, 2026: still no V4.1 Pro release or date); Nov 1 rumor roundups; baseline: https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017; Nov 12 gain review: AA Data API free catalog (v5.0.1); old-index launch delta (owner deep-research, Nov 12): V4 Pro 0424->0813 +8 (45->53) on v4.1.1, https://kingy.ai/blog/deepseek-v4-pro-0813-fable-5-price-fact-check/",
-          "lastVerified": "2026-11-12"
+          "source": "https://api-docs.deepseek.com/updates/ (Dec 14, 2026 DeepSeek-V4.1-Flash-1214 checkpoint; re-checked Dec 23, 2026: still no V4.1 Pro release or date); Nov 1 rumor roundups; baseline: https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017; Nov 12 gain review: AA Data API free catalog (v5.0.1); old-index launch delta (owner deep-research, Nov 12): V4 Pro 0424->0813 +8 (45->53) on v4.1.1, https://kingy.ai/blog/deepseek-v4-pro-0813-fable-5-price-fact-check/; Dec 23, 2026 re-check: AA Data API free catalog (index v5.1, 827 rows): deepseek-v4-1-flash (Max) 38, deepseek-v4-1-flash-1017 (Max) 31",
+          "lastVerified": "2026-12-23"
         },
         "light": {
           "id": "deepseek-v4-2-flash",
@@ -791,27 +801,26 @@
           "category": "light",
           "icon": "⚡",
           "stageColor": "#ff007a",
-          "status": "Not announced; V4.1 Flash 1017 is still the newest Flash release and the Dec 3 estimate passed without a launch (official change log re-checked Dec 5)",
+          "status": "Not announced; the newest Flash release is the V4.1 Flash 1214 checkpoint (Dec 14, 2026) and no V4.2 name or date is established (official change log re-checked Dec 23)",
           "hypeScore": 85,
-          "expectedGain": 5.0,
-          "explicitTargetDate": "2027-02-04T17:00:00.000Z",
-          "explicitWindowLabel": "Early Feb 2027 (cadence estimate; low confidence)",
-          "cadenceDays": 55,
+          "expectedGain": 7.0,
+          "explicitTargetDate": "2027-02-10T17:00:00.000Z",
+          "explicitWindowLabel": "Early Feb 2027 (single-interval estimate; low confidence)",
+          "cadenceDays": 58,
           "baseline": {
-            "name": "DeepSeek V4.1 Flash 1017 (max)",
-            "intel": 32.5,
-            "releaseDate": "2026-10-17",
-            "speed": 157.7
+            "name": "DeepSeek V4.1 Flash 1214 (Max)",
+            "intel": 38,
+            "releaseDate": "2026-12-14"
           },
           "features": [
-            "The latest official Flash release is V4.1 Flash 1017, dated Oct 17, rather than a new V4.2 version",
-            "The update improves agent benchmarks and output efficiency while retaining the same API name and pricing",
-            "The Dec 3 estimate passed without a matching launch: the official change log re-checked Dec 5, 2026 still ends at the Oct 17 V4.1 Flash update (the Nov 13 entry opens application APIs, not a model)",
-            "A V4.2 Flash name and release date remain speculative; Feb 4, 2027 is the first 55-day cadence slot after Dec 13, 2026 counted from the Oct 17 Flash update (Oct 17), with no added buffer, not an announced schedule and not new DeepSeek evidence",
-            "The Nov 12 AA API catalog leaves V4.1 Flash (Max, the Sept variant) unscored on v5, so no clean same-index v5 delta exists. Launch coverage reports V4.1 Flash 1017 at 45 vs the 0910 checkpoint at 39 on v4.3.2 (+6, +15.4%); scaling that refresh percentage onto the retained 1017 anchor (32.5) gives +5.0, projecting about 37.5 (scaled from v4.3.2 - scenario, not a v5 benchmark)."
+            "The newest official Flash release is the V4.1 Flash 1214 checkpoint, dated Dec 14, 2026, live under the same deepseek-flash API name and pricing rather than a new V4.2 version",
+            "The update improves agentic coding, computer use and project building while retaining the same API name and pricing",
+            "The Dec 3 estimate passed without a matching launch: the official change log re-checked Dec 23, 2026 ends at the Dec 14 V4.1 Flash 1214 entry (the Nov 13 entry opens application APIs, not a model)",
+            "A V4.2 Flash name and release date remain speculative; repeating the 58-day interval from V4.1 Flash 1017 (Oct 17) to the 1214 checkpoint (Dec 14) gives Feb 10, 2027; one interval is a weak forecasting basis, not an announced schedule",
+            "The Dec 23 AA Data API free catalog (index v5.1, 827 rows) scores V4.1 Flash 1214 (Max) at 38 versus 1017 (Max) at 31 on the same index and effort — an observed +7.0 same-index checkpoint step; the +7.0 gain repeats it over the 38 anchor as an independent estimate, projecting 45.0, not a benchmark. The prior +5.0 old-index v4.3.2 scaling is retired."
           ],
-          "source": "https://api-docs.deepseek.com/updates/ (Oct 17 update; checked Oct 20); Artificial Analysis data feed re-read Nov 1, 2026; baseline: https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017; Nov 12 gain review: AA Data API free catalog (v5.0.1); old-index launch delta (owner deep-research, Nov 12): V4.1 Flash 0910->1017 +6 (39->45) on v4.3.2, https://dev.to/gabrielanhaia/artificial-analysis-rates-deepseek-v41-flash-1017-at-45-up-from-39-at-026-a-task-ea3; Dec 5, 2026 re-check: https://api-docs.deepseek.com/updates/ (no model entry after the Oct 17 V4.1 Flash update; Nov 13 entry is application APIs only)",
-          "lastVerified": "2026-12-05"
+          "source": "https://api-docs.deepseek.com/updates/ (Dec 14, 2026 V4.1 Flash 1214 checkpoint; re-checked Dec 23, 2026); Artificial Analysis data feed re-read Nov 1, 2026; baseline: https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017; Nov 12 gain review: AA Data API free catalog (v5.0.1); old-index launch delta (owner deep-research, Nov 12): V4.1 Flash 0910->1017 +6 (39->45) on v4.3.2, https://dev.to/gabrielanhaia/artificial-analysis-rates-deepseek-v41-flash-1017-at-45-up-from-39-at-026-a-task-ea3; Dec 23, 2026 re-check: AA Data API free catalog (index v5.1, 827 rows): deepseek-v4-1-flash (Max) 38, deepseek-v4-1-flash-1017 (Max) 31; gain re-derived from the same-index pair",
+          "lastVerified": "2026-12-23"
         },
         "reasoning": {
           "id": "deepseek-v5-r3",
@@ -824,23 +833,22 @@
           "status": "Not announced",
           "hypeScore": 96,
           "expectedGain": 8.0,
-          "explicitTargetDate": "2026-12-26T17:00:00.000Z",
-          "explicitWindowLabel": "Late Dec 2026 (cadence estimate)",
+          "explicitTargetDate": "2027-02-22T17:00:00.000Z",
+          "explicitWindowLabel": "Late Feb 2027 (cadence estimate)",
           "cadenceDays": 70,
           "baseline": {
-            "name": "DeepSeek V4.1 Flash 1017 (max)",
-            "intel": 32.5,
-            "releaseDate": "2026-10-17",
-            "speed": 157.7
+            "name": "DeepSeek V4.1 Flash 1214 (Max)",
+            "intel": 38,
+            "releaseDate": "2026-12-14"
           },
           "features": [
-            "DeepSeek's current change log records V4.1 Flash 1017 on Oct 17; no V5 release entry was found",
-            "V5 is a speculative successor name; neither the version number nor the February date is confirmed",
-            "The Dec 26 countdown is the first 70-day cadence slot after Dec 13, 2026 counted from V4.1 Flash 1017 (Oct 17), with no added buffer; it is a cadence illustration, not a known dependency on V4.1 Pro or V4.2 Flash",
-            "Only a cross-tier leap (V4 Pro 0813 max 23.1 → V4.1 Flash 1017 max 32.6, +9.5) is observable in the Nov 12 AA API catalog; no same-tier flagship delta exists. The +8 over the 1017 baseline (32.5) stays a conservative labeled scenario, not a benchmark."
+            "DeepSeek's current change log records the V4.1 Flash 1214 checkpoint on Dec 14, 2026; no V5 release entry was found",
+            "V5 is a speculative successor name; neither the version number nor the date is confirmed",
+            "The Feb 22, 2027 countdown is the first 70-day cadence slot after Dec 23, 2026 counted from the 1214 checkpoint (Dec 14), with no added buffer; it is a cadence illustration, not a known dependency on V4.1 Pro or V4.2 Flash",
+            "Only a cross-tier leap (V4 Pro 0813 max 23.1 → V4.1 Flash 1017 max 32.6, +9.5) is observable in the Nov 12 AA API catalog; the Dec 23 v5.1 catalog also shows 1017 (Max) 31 -> 1214 (Max) 38 (+7.0) on the Flash line, while V4 Pro 0813 is unscored. The +8 over the 38 anchor stays a conservative labeled scenario, not a benchmark."
           ],
-          "source": "https://api-docs.deepseek.com/updates/ (Oct 17 update; checked Oct 20); Artificial Analysis data feed re-read Nov 1, 2026; baseline: https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017; Nov 12 gain review: AA Data API free catalog (v5.0.1)",
-          "lastVerified": "2026-11-12"
+          "source": "https://api-docs.deepseek.com/updates/ (Dec 14, 2026 V4.1 Flash 1214 checkpoint; checked Dec 23); Artificial Analysis data feed re-read Nov 1, 2026; baseline: https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017; Nov 12 gain review: AA Data API free catalog (v5.0.1); Dec 23, 2026 re-check: AA Data API free catalog (index v5.1, 827 rows): deepseek-v4-1-flash (Max) 38, deepseek-v4-1-flash-1017 (Max) 31, deepseek-v4-pro-0813 unscored",
+          "lastVerified": "2026-12-23"
         }
       }
     },
@@ -908,20 +916,19 @@
           "explicitWindowLabel": "Mid Jan 2027 (single-interval estimate: the 46-day M3.1 Flash to M4 gap applied to Dec 4; low confidence)",
           "cadenceDays": 46,
           "baseline": {
-            "name": "MiniMax M3.1 Flash",
-            "intel": 28.9,
-            "releaseDate": "2026-10-19",
-            "speed": 110.6
+            "name": "MiniMax M4 (Max)",
+            "intel": 43,
+            "releaseDate": "2026-12-04"
           },
           "features": [
             "MiniMax M4 was released Dec 4, 2026 through the MiniMax API, M Plan and MiniMax Code; 2.74T total parameters (66B active), 1M-token context, natively multimodal; API pricing $0.80/$3.10 per million tokens",
-            "M4 is unscored in the Dec 4 AA Data API free catalog (v5, 774 rows), so the measured anchor stays M3.1 Flash — the released flagship advances the date, not the score",
-            "The +10.2 gain repeats the only scored family pair on v5, MiniMax M3 (18.9) to M3.1 Flash (29.1); independent estimate, not an M4 benchmark (AA Data API v5.0.1 catalog, Nov 12)",
+            "M4 is now scored: the Dec 23 AA Data API free catalog (index v5.1, 827 rows) reads MiniMax-M4 (Max) 43 (Low 37; catalog release_date 2026-12-03), so the measured anchor moves from M3.1 Flash (28.9, v5.0.1) to M4's 43 — an index revision plus a new row, not a same-index family pair",
+            "The +10.2 gain repeats the only scored family pair on v5, MiniMax M3 (18.9) to M3.1 Flash (29.1) (v5.0.1, Nov 12); M3 and M3.1 Flash are unscored on v5.1, so the +10.2 stays a labeled independent estimate applied to the 43 anchor, projecting 53.2, not an M4 benchmark",
             "MiniMax teases a separate Cyber edition for security research and open weights within weeks, but no M4 Pro/Flash variant or M-series successor is announced",
             "The countdown is a single-interval illustration (the 46-day M3.1 Flash to M4 gap applied to Dec 4), not an announced schedule"
           ],
-          "source": "https://www.minimax.io/blog/m4 (published Dec 4, 2026; checked Dec 4); AA Data API free catalog re-read Dec 4, 2026 (v5, no M4 row); baseline: https://artificialanalysis.ai/models/minimax-m3-1-flash; Nov 12 gain review: AA Data API free catalog (v5.0.1); prior Pro placeholder retired (https://www.minimax.io/blog/minimax-m31f, Oct 19, 2026)",
-          "lastVerified": "2026-12-04"
+          "source": "https://www.minimax.io/blog/m4 (published Dec 4, 2026; checked Dec 4); AA Data API free catalog re-read Dec 4, 2026 (v5, no M4 row); baseline: https://artificialanalysis.ai/models/minimax-m3-1-flash; Nov 12 gain review: AA Data API free catalog (v5.0.1); prior Pro placeholder retired (https://www.minimax.io/blog/minimax-m31f, Oct 19, 2026); Dec 23, 2026 re-read: AA Data API free catalog (index v5.1, 827 rows): minimax-m4 (Max) 43, Low 37; minimax-m3-1-flash unscored; anchor moved from M3.1 Flash 28.9 (v5.0.1) to M4 43",
+          "lastVerified": "2026-12-23"
         }
       }
     },
@@ -942,7 +949,7 @@
           "category": "frontier",
           "icon": "🔷",
           "stageColor": "#2d5bff",
-          "status": "GLM-5.4 released Nov 23 to all GLM Coding Plan users; no GLM-5.5 name or date is announced, and the Feb 28 target is a single-interval estimate",
+          "status": "GLM-5.4 released Nov 23 to all GLM Coding Plan users and now scored (AA v5.1 37); no GLM-5.5 name or date is announced, and the Feb 28 target is a single-interval estimate",
           "hypeScore": 85,
           "expectedGain": 4.2,
           "explicitTargetDate": "2027-02-28T09:00:00.000Z",
@@ -952,20 +959,19 @@
             "glm-5-4"
           ],
           "baseline": {
-            "name": "GLM-5.3",
-            "intel": 31.7,
-            "releaseDate": "2026-08-18",
-            "speed": 77.0
+            "name": "GLM-5.4 (Max)",
+            "intel": 37,
+            "releaseDate": "2026-11-23"
           },
           "features": [
             "Z.ai released GLM-5.4 on Nov 23, 2026: Z.ai lead Zixuan Li announced it is available to all GLM Coding Plan users, with new vision capabilities, stronger all-round coding performance and 50% more weekly quota than GLM-5.3; the model id is glm-5.4 (glm-5.4[1m] for the 1M-context setting in Claude Code). The announcement carried no benchmarks",
-            "The docs.z.ai release notes and model guide still list GLM-5.3 (Aug 18) as the newest at the Nov 23 check (changelog lag), and the AA Data API free catalog fetched Nov 23 (index v5, 765 rows) has no GLM-5.4 row yet, so the measured anchor stays GLM-5.3 (31.7) until 5.4 is scored",
+            "The docs.z.ai release notes and model guide still list GLM-5.3 (Aug 18) as the newest at the Nov 23 check (changelog lag), but the Dec 23 AA Data API free catalog (index v5.1, 827 rows) now scores GLM-5.4 (Max) at 37 (Low 27; catalog release_date 2026-12-02), so the measured anchor moves from GLM-5.3 (31.7, v5.0.1) to GLM-5.4's 37",
             "GLM-5.5 is a speculative successor label, not an announced model; an unconfirmed community rumor says it could arrive next month at around 3T total parameters — that rumor is not used for the date",
-            "Repeating the 97-day interval from GLM-5.3 (Aug 18) to GLM-5.4 (Nov 23) gives Feb 28, 2027; one interval is a weak forecasting basis, not an announced schedule. The 09:00 UTC / 17:00 SGT target aligns the displayed date, not a verified launch hour.",
-            "GLM-5.3 reads 31.7 on the v5 index. GLM-5.4 has no v5 score yet and GLM-5.2/5.1/5 have none in the Nov 23 AA API catalog, so no same-index v5 delta exists. The +4.2 keeps the owner-approved labeled scenario scaled from the old-index post-training refresh GLM-5.2->5.3 (+7, 53->60 on v4.1.1, +13.2%) onto the retained 31.7 anchor, projecting about 35.9 (scaled from v4.1.1 - scenario, not a v5 benchmark). Third-party reports describe GLM-5.4 as a Loop Transformer architecture step; the old-index architecture scenario (GLM-5.2 +11 over GLM-5.1, 40->51 on v4.1, +27.5%, about +8.7 scaled) is not applied because that architecture claim is unverified and concerns 5.4, not 5.5."
+            "Repeating the 97-day interval from GLM-5.3 (Aug 18) to GLM-5.4 (Nov 23) gives Feb 28, 2027; one interval is a weak forecasting basis, not an announced schedule. The 09:00 UTC / 17:00 SGT target aligns the displayed date, not a verified launch hour; no added buffer",
+            "GLM-5.4 reads 37 on v5.1; GLM-5.3, 5.2, 5.1 and 5 are unscored on v5.1, so no same-index v5.1 delta exists. The +4.2 keeps the owner-approved labeled scenario scaled from the old-index post-training refresh GLM-5.2->5.3 (+7, 53->60 on v4.1.1, +13.2%) over the 37 anchor as a conservative scenario, projecting 41.2 (scaled from v4.1.1 - scenario, not a v5 benchmark). Third-party reports describe GLM-5.4 as a Loop Transformer architecture step; the old-index architecture scenario (GLM-5.2 +11 over GLM-5.1, 40->51 on v4.1, +27.5%) is not applied because that architecture claim is unverified."
           ],
-          "source": "Primary source checked Nov 23, 2026: Z.ai lead Zixuan Li announcement, https://x.com/ZixuanLi_/status/2124719275864670681 (Nov 23, 2026 04:18 UTC: GLM-5.4 available to all GLM Coding Plan users; new vision capabilities, stronger all-round coding, 50% more weekly quota than GLM-5.3; same-thread follow-up gives model ids glm-5.4 / glm-5.4[1m]); https://docs.z.ai/release-notes/new-released and https://docs.z.ai/guides/llm/glm-5.3 (re-checked Nov 23, 2026: GLM-5.3 still listed newest - changelog lag); AA Data API free catalog fetched Nov 23, 2026 (index v5, 765 rows): no glm-5-4 row, glm-5-3 Max 31.7. The GLM-5.5 name and Feb 28 target are speculative extrapolations, not Z.ai announcements. Nov 12 gain review: AA Data API free catalog (v5.0.1); old-index launch delta (owner deep-research, Nov 12): GLM-5.2->5.3 +7 (53->60) on v4.1.1, https://artificialanalysis.ai/articles/glm-5-2-is-the-new-leading-open-weights-model-on-the-artificial-analysis-intelligence-index and https://inferencex.semianalysis.com/model/glm-5-3",
-          "lastVerified": "2026-11-23"
+          "source": "Primary source checked Nov 23, 2026: Z.ai lead Zixuan Li announcement, https://x.com/ZixuanLi_/status/2124719275864670681 (Nov 23, 2026 04:18 UTC: GLM-5.4 available to all GLM Coding Plan users; new vision capabilities, stronger all-round coding, 50% more weekly quota than GLM-5.3; same-thread follow-up gives model ids glm-5.4 / glm-5.4[1m]); https://docs.z.ai/release-notes/new-released and https://docs.z.ai/guides/llm/glm-5.3 (re-checked Nov 23, 2026: GLM-5.3 still listed newest - changelog lag); AA Data API free catalog fetched Nov 23, 2026 (index v5, 765 rows): no glm-5-4 row, glm-5-3 Max 31.7. The GLM-5.5 name and Feb 28 target are speculative extrapolations, not Z.ai announcements. Nov 12 gain review: AA Data API free catalog (v5.0.1); old-index launch delta (owner deep-research, Nov 12): GLM-5.2->5.3 +7 (53->60) on v4.1.1, https://artificialanalysis.ai/articles/glm-5-2-is-the-new-leading-open-weights-model-on-the-artificial-analysis-intelligence-index and https://inferencex.semianalysis.com/model/glm-5-3; Dec 23, 2026 re-read: AA Data API free catalog (index v5.1, 827 rows): glm-5-4 (Max) 37 (Low 27; release_date 2026-12-02), glm-5-3 unscored; anchor moved from GLM-5.3 31.7 (v5.0.1) to GLM-5.4 37",
+          "lastVerified": "2026-12-23"
         }
       }
     }
