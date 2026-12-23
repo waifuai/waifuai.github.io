@@ -153,8 +153,8 @@
           "status": "No Grok 4.8 launch or date found in the sources checked Dec 23; Musk has publicly said it is running late; revised judgment forecast, not an announced date",
           "hypeScore": 98,
           "expectedGain": 4.5,
-          "explicitTargetDate": "2027-01-27T17:00:00.000Z",
-          "explicitWindowLabel": "Late Jan 2027 (cadence estimate; low confidence)",
+          "explicitTargetDate": "2026-12-26T17:00:00.000Z",
+          "explicitWindowLabel": "Late Dec 2026 (cadence estimate; low confidence)",
           "cadenceDays": 32,
           "baseline": {
             "name": "Grok 4.7",
@@ -166,11 +166,11 @@
             "The sources checked Dec 23 (docs.x.ai release notes, x.ai/news) still list Grok 4.7 as xAI's newest foundation model; no Grok 4.8 launch or schedule was found, and the Dec 14 release-notes entry is a ramp-limits API note, not a model",
             "Musk has publicly said Grok 4.8 is running late, prioritizing real-world usefulness over benchmark scores; Grok 4.9 and Grok 5 remain in training ahead of it without dates",
             "The Oct 20, Nov 5 and Nov 19 estimates passed without a matching launch; the dates since then were owner-requested buffers, not announced dates.",
-            "The Dec 26 cadence slot is skipped so no forecast lands in December 2026 (owner request Dec 23, 2026); the Jan 27, 2027 target is the next 32-day cadence slot counted from Grok 4.7 (Sept 21), with no added buffer, not new xAI evidence.",
+            "The Dec 26, 2026 target is the next 32-day cadence slot counted from Grok 4.7 (Sept 21), with no added buffer, not new xAI evidence. The Dec 23, 2026 owner rule that kept every target out of December was dropped the same day at the owner's request, restoring this card's own cadence slot.",
             "Reported ~2.5-trillion-parameter specifications and the new C++ inference stack remain unconfirmed press reports, not xAI announcements",
             "The 4.8 name is speculative. The +4.5 gain repeats the observed v5 leap from Grok 4.6 (Xhigh, 31.0) to Grok 4.7 (Xhigh, 35.5); independent estimate over the retained Grok 4.7 baseline (35), not a benchmark (AA Data API v5.0.1 catalog, Nov 12). The Dec 23 AA catalog (index v5.1, 827 rows) reads Grok 4.7 (Xhigh) 34; the retained 35 anchor keeps its v5 provenance."
           ],
-          "source": "https://docs.x.ai/developers/release-notes; https://docs.x.ai/developers/models; https://x.ai/news/grok-4-7 (checked Oct 22, 2026); Nov 12 re-check: docs.x.ai models/release notes and x.ai/news (Grok Bot 1.0, Nov 2, is a product update, not a foundation model); Nov 19 is a judgment forecast, not an announced date; Nov 12 gain review: AA Data API free catalog (v5.0.1); Dec 23, 2026 re-check: https://docs.x.ai/developers/release-notes (no Grok 4.8; Dec 14 ramp-limits note only) and AA Data API free catalog (index v5.1, 827 rows): no grok-4-8 row, Grok 4.7 (Xhigh) 34; the Dec 26 slot is skipped so no forecast lands in Dec 2026 and the target is re-gridded to Jan 27, 2027",
+          "source": "https://docs.x.ai/developers/release-notes; https://docs.x.ai/developers/models; https://x.ai/news/grok-4-7 (checked Oct 22, 2026); Nov 12 re-check: docs.x.ai models/release notes and x.ai/news (Grok Bot 1.0, Nov 2, is a product update, not a foundation model); Nov 19 is a judgment forecast, not an announced date; Nov 12 gain review: AA Data API free catalog (v5.0.1); Dec 23, 2026 re-check: https://docs.x.ai/developers/release-notes (no Grok 4.8; Dec 14 ramp-limits note only) and AA Data API free catalog (index v5.1, 827 rows): no grok-4-8 row, Grok 4.7 (Xhigh) 34; the Dec 26, 2026 cadence slot is the target (the Dec 23 owner December buffer was dropped the same day at the owner's request)",
           "lastVerified": "2026-12-23"
         }
       }
@@ -468,8 +468,8 @@
           "status": "Speculative Flash tier of Qwen 4; no Qwen4 Flash listing or announcement found (Dec 23 AA catalog), and Qoder's Qoduck alias remains undisclosed",
           "hypeScore": 90,
           "expectedGain": 2.0,
-          "explicitTargetDate": "2027-01-23T17:00:00.000Z",
-          "explicitWindowLabel": "Late Jan 2027 (cadence estimate; low confidence)",
+          "explicitTargetDate": "2026-12-29T17:00:00.000Z",
+          "explicitWindowLabel": "Late Dec 2026 (cadence estimate; low confidence)",
           "cadenceDays": 25,
           "baseline": {
             "name": "Qwen3.8-Flash-Next",
@@ -479,11 +479,11 @@
           "features": [
             "Would succeed Qwen3.8-Flash-Next, the architecture preview released Aug 26, 2026",
             "The Nov 12 AA API catalog shows Qwen3.8-Flash-Next at 28.6 (v5), but no earlier Flash generation is scored, so no same-index delta exists; the +2 stays a conservative labeled scenario. The baseline anchor is unchanged (gains-only review).",
-            "The Sept 22 official roadmap names the Qwen 4 family, not a Flash release. This tier name is speculative; the Dec 29 cadence slot is skipped so no forecast lands in December 2026 (owner request Dec 23), and the Jan 23, 2027 target is the next 25-day cadence slot counted from Qwen3.8-Flash-Next (Aug 26), with no added buffer.",
+            "The Sept 22 official roadmap names the Qwen 4 family, not a Flash release. This tier name is speculative; the Dec 29, 2026 target is the next 25-day cadence slot counted from Qwen3.8-Flash-Next (Aug 26), with no added buffer. The Dec 23 owner rule that kept every target out of December was dropped the same day at the owner's request, restoring this card's own cadence slot.",
             "Qoder's official notice checked Nov 12 leaves Qoduck's identity undisclosed; the Nov 7-11 promotion window is not a Qwen release date. Alibaba's Model Studio model list shows qwen4-max-preview only — no qwen4-flash listing or announcement. The Dec 23 AA catalog (index v5.1, 827 rows) has no qwen4-flash row; Qwen4 35B A3B (Dec 4, 2026, Xhigh 24) is a small open Qwen4 model, not a Flash-tier listing.",
             "Expected to use the same hybrid attention design as the Flash-Next preview (Gated DeltaNet with Qwen Sparse Attention)"
           ],
-          "source": "Primary-source review Nov 12, 2026: https://www.alibabacloud.com/help/en/model-studio/qwen4-max-preview and https://www.alibabacloud.com/help/en/model-studio/models (Max-tier preview only; no Flash listing); https://docs.qoder.com/events/qoduck-free (Qoduck identity undisclosed; Nov 7-11 promotion window in Singapore time); https://www.alibabacloud.com/en/press-room/alibaba-unveils-roadmap-on-full-stack-ai-strategy (Sept 22 training/roadmap announcement). Neither page verifies Qoduck = Qwen 4 Flash or a Flash release date. The Nov 1 forecast and Flash-Next baseline are unchanged; no benchmark refresh was performed.; Nov 12 gain review: AA Data API free catalog (v5.0.1); Dec 23, 2026 re-read: AA Data API free catalog (index v5.1, 827 rows) — no qwen4-flash row, Qwen4 35B A3B (Xhigh) 24, Qwen3.8-Flash-Next unscored; the Dec 29 slot is skipped so no forecast lands in Dec 2026, target re-gridded to Jan 23, 2027",
+          "source": "Primary-source review Nov 12, 2026: https://www.alibabacloud.com/help/en/model-studio/qwen4-max-preview and https://www.alibabacloud.com/help/en/model-studio/models (Max-tier preview only; no Flash listing); https://docs.qoder.com/events/qoduck-free (Qoduck identity undisclosed; Nov 7-11 promotion window in Singapore time); https://www.alibabacloud.com/en/press-room/alibaba-unveils-roadmap-on-full-stack-ai-strategy (Sept 22 training/roadmap announcement). Neither page verifies Qoduck = Qwen 4 Flash or a Flash release date. The Nov 1 forecast and Flash-Next baseline are unchanged; no benchmark refresh was performed.; Nov 12 gain review: AA Data API free catalog (v5.0.1); Dec 23, 2026 re-read: AA Data API free catalog (index v5.1, 827 rows) — no qwen4-flash row, Qwen4 35B A3B (Xhigh) 24, Qwen3.8-Flash-Next unscored; the Dec 29, 2026 cadence slot is the target (the Dec 23 owner December buffer was dropped the same day at the owner's request)",
           "lastVerified": "2026-12-23"
         }
       }
