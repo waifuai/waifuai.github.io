@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-28",
   "researchBaselines": {
     "openai": {
       "name": "GPT-6.3 Astra (Max)",
@@ -150,11 +150,11 @@
           "category": "frontier",
           "icon": "🟠",
           "stageColor": "#ffb300",
-          "status": "No Grok 4.8 launch or date found in the sources checked Dec 23; Musk has publicly said it is running late; revised judgment forecast, not an announced date",
+          "status": "No Grok 4.8 launch in the sources checked Dec 28 (docs.x.ai release notes and models still list Grok 4.7 as newest); Musk said Dec 24 the model is now the 1.8T looped build and at least a beta is coming shortly after Christmas, with no exact date",
           "hypeScore": 98,
           "expectedGain": 4.5,
-          "explicitTargetDate": "2026-12-26T17:00:00.000Z",
-          "explicitWindowLabel": "Late Dec 2026 (cadence estimate; low confidence)",
+          "explicitTargetDate": "2027-01-27T17:00:00.000Z",
+          "explicitWindowLabel": "Late Jan 2027 (cadence estimate; low confidence)",
           "cadenceDays": 32,
           "baseline": {
             "name": "Grok 4.7",
@@ -163,15 +163,15 @@
             "speed": 67.6
           },
           "features": [
-            "The sources checked Dec 23 (docs.x.ai release notes, x.ai/news) still list Grok 4.7 as xAI's newest foundation model; no Grok 4.8 launch or schedule was found, and the Dec 14 release-notes entry is a ramp-limits API note, not a model",
-            "Musk has publicly said Grok 4.8 is running late, prioritizing real-world usefulness over benchmark scores; Grok 4.9 and Grok 5 remain in training ahead of it without dates",
-            "The Oct 20, Nov 5 and Nov 19 estimates passed without a matching launch; the dates since then were owner-requested buffers, not announced dates.",
-            "The Dec 26, 2026 target is the next 32-day cadence slot counted from Grok 4.7 (Sept 21), with no added buffer, not new xAI evidence. The Dec 23, 2026 owner rule that kept every target out of December was dropped the same day at the owner's request, restoring this card's own cadence slot.",
-            "Reported ~2.5-trillion-parameter specifications and the new C++ inference stack remain unconfirmed press reports, not xAI announcements",
-            "The 4.8 name is speculative. The +4.5 gain repeats the observed v5 leap from Grok 4.6 (Xhigh, 31.0) to Grok 4.7 (Xhigh, 35.5); independent estimate over the retained Grok 4.7 baseline (35), not a benchmark (AA Data API v5.0.1 catalog, Nov 12). The Dec 23 AA catalog (index v5.1, 827 rows) reads Grok 4.7 (Xhigh) 34; the retained 35 anchor keeps its v5 provenance."
+            "The sources checked Dec 28 (docs.x.ai release notes and models, x.ai/news) still list Grok 4.7 as the newest foundation model; no Grok 4.8 launch, model ID or date was found.",
+            "On Dec 24, Musk said Grok 4.8 will use the 1.8T looped model instead of the 1.7T unlooped build, and that at least a beta is coming shortly after Christmas; no exact date was given. His Dec 17 post had said it would release the week of Dec 21.",
+            "The Oct 20, Nov 5, Nov 19 and Dec 26 estimates passed without a matching launch; the dates since then were cadence slots, not announced dates.",
+            "The Jan 27, 2027 target is the next 32-day cadence slot after Dec 28, 2026 counted from Grok 4.7 (Sept 21), with no added buffer, not new xAI evidence.",
+            "Reported parameter specifications and the new C++ inference stack remain unconfirmed press reports, not xAI announcements; Musk's Dec 24 post is his own statement, not a model card or benchmark.",
+            "The 4.8 name is speculative. The +4.5 gain repeats the observed v5 leap from Grok 4.6 (Xhigh, 31.0) to Grok 4.7 (Xhigh, 35.5); independent estimate over the retained Grok 4.7 baseline (35), not a benchmark (AA Data API v5.0.1 catalog, Nov 12). The Dec 28 AA catalog (index v5.1, 828 rows) reads Grok 4.7 (Xhigh) 34; the retained 35 anchor keeps its v5 provenance."
           ],
-          "source": "https://docs.x.ai/developers/release-notes; https://docs.x.ai/developers/models; https://x.ai/news/grok-4-7 (checked Oct 22, 2026); Nov 12 re-check: docs.x.ai models/release notes and x.ai/news (Grok Bot 1.0, Nov 2, is a product update, not a foundation model); Nov 19 is a judgment forecast, not an announced date; Nov 12 gain review: AA Data API free catalog (v5.0.1); Dec 23, 2026 re-check: https://docs.x.ai/developers/release-notes (no Grok 4.8; Dec 14 ramp-limits note only) and AA Data API free catalog (index v5.1, 827 rows): no grok-4-8 row, Grok 4.7 (Xhigh) 34; the Dec 26, 2026 cadence slot is the target (the Dec 23 owner December buffer was dropped the same day at the owner's request)",
-          "lastVerified": "2026-12-23"
+          "source": "https://docs.x.ai/developers/release-notes; https://docs.x.ai/developers/models; https://x.ai/news/grok-4-7 (checked Oct 22, 2026); Nov 12 re-check: docs.x.ai models/release notes and x.ai/news (Grok Bot 1.0, Nov 2, is a product update, not a foundation model); Nov 19 is a judgment forecast, not an announced date; Nov 12 gain review: AA Data API free catalog (v5.0.1); Dec 23, 2026 re-check: https://docs.x.ai/developers/release-notes (no Grok 4.8; Dec 14 ramp-limits note only) and AA Data API free catalog (index v5.1, 827 rows): no grok-4-8 row, Grok 4.7 (Xhigh) 34; the Dec 26, 2026 cadence slot is the target (the Dec 23 owner December buffer was dropped the same day at the owner's request); Dec 28, 2026 re-check: https://docs.x.ai/developers/release-notes and https://docs.x.ai/developers/models (still Grok 4.7; no Grok 4.8), x.ai/news has no Grok 4.8 launch (Musk Dec 24 post: 1.8T looped model, at least a beta shortly after Christmas, no date), and AA Data API free catalog (index v5.1, 828 rows): no grok-4-8 row, Grok 4.7 (Xhigh) 34; the Jan 27, 2027 cadence slot is the target",
+          "lastVerified": "2026-12-28"
         }
       }
     },
