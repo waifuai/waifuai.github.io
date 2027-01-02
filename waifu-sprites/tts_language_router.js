@@ -115,7 +115,11 @@
       }
       const analysis = analyze(spoken);
       const original = voices.find(v => v.id === voiceId);
-      let lang = analysis.strong ? analysis.lang : state.lang || analysis.lang || (original && original.language) || 'en-US';
+      // A detected language outranks the conversation hint: state.lang is only
+      // for text with no language signal at all ("ok", "hmm"). Preferring it
+      // first kept the English voice on a Spanish reply in an English chat
+      // (owner bug report 2027-01-02).
+      let lang = analysis.lang || state.lang || (original && original.language) || 'en-US';
       let needsDecision = enabled && auto && analysis.needsDecision;
       if (state.confirmed && analysis.reason === 'weak-latin' && (base(analysis.lang) === base(state.lang) || analysis.scores[base(state.lang)] > 0 || Math.max(...Object.values(analysis.scores)) === 0)) needsDecision = false;
       if (analysis.reason === 'neutral-short') lang = state.lang || (original && original.language) || 'en-US';
@@ -124,6 +128,13 @@
         if (analysis.reason !== 'neutral-short') replies.set(cacheKey, plan);
         if (replies.size > 100) replies.delete(replies.keys().next().value);
         if (analysis.strong) remember(plan);
+        else if (analysis.lang && base(analysis.lang) !== base(state.lang)
+                 && (analysis.scores[base(analysis.lang)] || 0) > (analysis.scores[base(state.lang)] || 0)) {
+          // A weaker but winning detection still switches the conversation
+          // language, so the next neutral "ok" stays in the new language
+          // instead of snapping back to the old one (owner 2027-01-02).
+          state.lang = analysis.lang;
+        }
       }
       return plan;
     }

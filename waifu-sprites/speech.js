@@ -99,36 +99,49 @@ const Speech = (() => {
   async function resolve(text, plan = null, preview=false) {
     const voice = byId(settings.voiceId) || byId('browser-female') || VOICES[0];
     const target = (plan && plan.lang) || (window.TTSLanguageRouter ? window.TTSLanguageRouter.analyze(stripForTTS(text)).lang : null) || voice.language;
+    // Route the voice the same way the companion app does: a reply's language
+    // picks the voice, so a Spanish reply is never read by the English default
+    // just because the page or the chat started in English (owner bug report
+    // 2027-01-02).
+    const auto = !preview && !(plan && plan.auto === false);
+    const routed = window.TTSLanguageRouter
+      ? window.TTSLanguageRouter.selectVoice(VOICES, voice.id, target, auto) : null;
+    const spokenVoice = routed && routed.voiceId ? (byId(routed.voiceId) || voice) : voice;
+    const spokenLang = (routed && routed.lang) || target;
 
     // A TikTok voice is opt-in by selection. Only this branch sends reply
-    // text to an external speech service; browser voices stay local.
-    if (voice.provider === 'tiktok' && window.TikTokTTS) {
+    // text to an external speech service; browser voices stay local. When the
+    // router switched to a browser voice for this language, skip TikTok.
+    if (spokenVoice.provider === 'tiktok' && (!routed || routed.provider === 'tiktok') && window.TikTokTTS) {
       try {
-        const audio = await window.TikTokTTS.synthesize(text, voice.id);
+        const audio = await window.TikTokTTS.synthesize(text, spokenVoice.id);
         const decoded = await window.TikTokTTS.decode(audio, ctx);
         ctx = decoded.context;
-        return { kind: 'buffer', buffer: decoded.buffer, text, voiceId: voice.id,
-          gender: voice.gender, lang: (plan && plan.lang) || voice.language, provider: 'tiktok' };
+        return { kind: 'buffer', buffer: decoded.buffer, text, voiceId: spokenVoice.id,
+          gender: spokenVoice.gender, lang: spokenLang, provider: 'tiktok' };
       } catch (e) {
-        reportEvent('tts_provider_error', { provider: 'tiktok', voice_id: voice.id });
+        reportEvent('tts_provider_error', { provider: 'tiktok', voice_id: spokenVoice.id });
         // Fall through to the installed browser voice for the same language.
       }
     }
 
-    const installed = window.speechSynthesis ? browserVoice(target, voice.gender) : null;
+    const installed = window.speechSynthesis ? browserVoice(spokenLang, voice.gender) : null;
     if (!installed) return { kind: 'silent' };
     return { kind: 'browser', text, gender: voice.gender, lang: installed.lang };
   }
 
   function browserVoice(lang, gender) {
     const all = speechSynthesis.getVoices();
+    let usedLang = lang;
     let local = all.filter(v => v.lang.split('-')[0].toLowerCase() === lang.split('-')[0].toLowerCase());
     if (!local.length) {
       const fallbackLang = (byId(settings.voiceId) || { language: 'en-US' }).language;
       local = all.filter(v => v.lang.split('-')[0].toLowerCase() === fallbackLang.split('-')[0].toLowerCase());
+      usedLang = fallbackLang;
     }
     if (!local.length) return null;
-    return window.TTSLanguageRouter.browserVoiceForGender(local, gender);
+    const v = window.TTSLanguageRouter.browserVoiceForGender(local, gender);
+    return v ? { voice: v, lang: usedLang } : null;
   }
 
   async function speakBrowser(text, lang, gender,onStart) {
@@ -143,9 +156,9 @@ const Speech = (() => {
     if (!selected) return;
     await new Promise(done => {
       const u = new SpeechSynthesisUtterance(text);
-      u.lang = lang;
+      u.lang = selected.lang || lang;
       u.volume = settings.volume;
-      const v = selected;
+      const v = selected.voice;
       if (v) u.voice = v;
       // A stalled utterance (a known Chrome behaviour) must not hang the queue.
       const watchdog = setTimeout(() => { speechSynthesis.cancel(); done(); }, Math.max(10000, text.length / 12 * 1000 + 8000));
